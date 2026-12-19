@@ -1,732 +1,752 @@
 {
-  "base": "https://synthtechlabs.github.io",
-  "org": "https://github.com/SYNTHTECHLABS",
-  "main": "https://synthtechlabs.com",
-  "legal": {
-    "imprint": "https://synthtechlabs.com/impressum/",
-    "privacy": "https://synthtechlabs.com/datenschutz/",
-    "contact": "https://synthtechlabs.com/kontakt/"
+ "base": "https://synthtechlabs.github.io",
+ "org": "https://github.com/SYNTHTECHLABS",
+ "main": "https://synthtechlabs.com",
+ "legal": {
+  "imprint": "https://synthtechlabs.com/impressum/",
+  "privacy": "https://synthtechlabs.com/datenschutz/",
+  "contact": "https://synthtechlabs.com/kontakt/"
+ },
+ "author": "Salih Kurtlar",
+ "categories": {
+  "control": {
+   "en": "Control & Core",
+   "de": "Steuerung & Kern"
   },
-  "author": "Salih Kurtlar",
-  "categories": {
-    "control": {
-      "en": "Control & Core",
-      "de": "Steuerung & Kern"
-    },
-    "ops": {
-      "en": "Operations & Automation",
-      "de": "Betrieb & Automatisierung"
-    },
-    "ai": {
-      "en": "AI & Assistance",
-      "de": "KI & Assistenz"
-    },
-    "business": {
-      "en": "Business & Commerce",
-      "de": "Handel & Geschäft"
-    },
-    "infrastructure": {
-      "en": "Build & Infrastructure",
-      "de": "Bau & Infrastruktur"
-    },
-    "hardware": {
-      "en": "Hardware & Devices",
-      "de": "Hardware & Geräte"
-    }
+  "ops": {
+   "en": "Operations & Automation",
+   "de": "Betrieb & Automatisierung"
   },
-  "ui": {
-    "en": {
-      "lang": "en",
-      "htmlLang": "en",
-      "otherLang": "de",
-      "otherLabel": "Deutsch",
-      "nav": {
-        "universe": "Universe",
-        "projects": "Projects",
-        "architect": "The Architect",
-        "start": "Get started"
-      },
-      "skip": "Skip to content",
-      "heroKicker": "SYNTH.UNIVERSE · open source",
-      "heroTitle": "Build your own<br>mobile infrastructure.",
-      "heroText": "A control center and a set of tools for Android and Termux: backups, health checks, shop automation, device bridges. Everything runs on your phone, everything is public, everything is free.",
-      "ctaPrimary": "Get the Control Center",
-      "ctaSecondary": "Browse the tools",
-      "facts": [
-        [
-          "{n}",
-          "public tools"
-        ],
-        [
-          "Apache-2.0",
-          "license"
-        ],
-        [
-          "0",
-          "cloud accounts needed"
-        ],
-        [
-          "127.0.0.1",
-          "loopback only"
-        ]
-      ],
-      "universeKicker": "How it fits together",
-      "universeTitle": "One control center. Many tools.",
-      "universeText": "SYNTH.CONTROL is the launcher. It installs, starts, stops and watches the other tools with one tap. Each tool is its own public repository and also runs on its own.",
-      "projectsKicker": "Projects",
-      "projectsTitle": "The tools",
-      "projectsText": "Every tool is a small Node.js service without dependencies. Open source under Apache-2.0.",
-      "all": "All",
-      "soon": "Coming soon",
-      "beta": "Beta",
-      "readMore": "Details",
-      "repo": "Repository",
-      "architectKicker": "The Architect",
-      "architectTitle": "I build the connection in between.",
-      "architectText": "A device sends a signal. An application is waiting for it. In between sits my work: hardware, software, interfaces and automation, thought of as one system. I am Salih Kurtlar, a self-employed software architect with hardware know-how. The technology behind it is called SYNTH.",
-      "principles": [
-        [
-          "Understand first, then build.",
-          "Every project starts with the process, not with the tool."
-        ],
-        [
-          "Every connection can be checked.",
-          "Interfaces with clear permissions, a log and a way back."
-        ],
-        [
-          "Keep it local.",
-          "Services bind to loopback, write actions ask for confirmation, secrets stay on your device."
-        ],
-        [
-          "Nothing hidden.",
-          "Open source, no tracking, no accounts."
-        ]
-      ],
-      "mainLink": "More about my work at synthtechlabs.com",
-      "startKicker": "Get started",
-      "startTitle": "Three steps on your phone.",
-      "startText": "You need an Android phone with Termux (from F-Droid or GitHub, not the Play Store). No root, no cloud, no cost.",
-      "steps": [
-        [
-          "Install the basics",
-          "pkg update && pkg upgrade -y\npkg install -y nodejs git"
-        ],
-        [
-          "Get the Control Center",
-          "git clone https://github.com/SYNTHTECHLABS/synth-control.git\ncd synth-control\nbash install.sh"
-        ],
-        [
-          "Start and open it",
-          "synth-control start\n# then open http://127.0.0.1:4900/ in the phone browser"
-        ]
-      ],
-      "startAfter": "The setup wizard shows your access token once. From the dashboard you can install every other tool with one tap.",
-      "copy": "Copy",
-      "copied": "Copied",
-      "footerTagline": "SYNTH Tech Labs · The Architect",
-      "imprint": "Legal notice",
-      "privacy": "Privacy",
-      "contact": "Contact",
-      "noTracking": "No cookies, no tracking, no external requests.",
-      "licenseLine": "All projects are open source under the Apache-2.0 license.",
-      "page": {
-        "homeTitle": "SYNTH.UNIVERSE – open-source control center and tools for Android & Termux",
-        "homeDesc": "SYNTH.UNIVERSE is a free, open-source control center and a set of tools for Android and Termux: backups, health checks, PayPal–Shopify tracking sync, Tasker bridges and more. Local, no cloud.",
-        "projectsIndexTitle": "All SYNTH.UNIVERSE tools",
-        "back": "All tools",
-        "install": "Install",
-        "viaControl": "Through the Control Center",
-        "viaControlText": "Open SYNTH.CONTROL, go to the Universe tab and tap Install on {name}. It starts on port {port}.",
-        "standalone": "Stand-alone",
-        "requirements": "Requirements",
-        "reqDefault": "Android with Termux and Node.js 18 or newer. No npm packages.",
-        "highlights": "What it does",
-        "related": "Related tools",
-        "license": "License",
-        "licenseValue": "Apache-2.0",
-        "status": "Status",
-        "port": "Port",
-        "notPublished": "This tool is being prepared for release. The repository will be linked here as soon as it is public.",
-        "sourceCode": "Source code on GitHub",
-        "notFoundTitle": "Page not found",
-        "notFoundText": "This page does not exist. Go back to the start page."
-      }
-    },
-    "de": {
-      "lang": "de",
-      "htmlLang": "de",
-      "otherLang": "en",
-      "otherLabel": "English",
-      "nav": {
-        "universe": "Universe",
-        "projects": "Projekte",
-        "architect": "Der Architekt",
-        "start": "Loslegen"
-      },
-      "skip": "Zum Inhalt springen",
-      "heroKicker": "SYNTH.UNIVERSE · Open Source",
-      "heroTitle": "Baue deine eigene<br>mobile Infrastruktur.",
-      "heroText": "Ein Control Center und eine Reihe von Werkzeugen für Android und Termux: Sicherungen, Gesundheitschecks, Shop-Automatisierung, Geräte-Brücken. Alles läuft auf deinem Handy, alles ist öffentlich, alles ist kostenlos.",
-      "ctaPrimary": "Control Center holen",
-      "ctaSecondary": "Werkzeuge ansehen",
-      "facts": [
-        [
-          "{n}",
-          "öffentliche Werkzeuge"
-        ],
-        [
-          "Apache-2.0",
-          "Lizenz"
-        ],
-        [
-          "0",
-          "Cloud-Konten nötig"
-        ],
-        [
-          "127.0.0.1",
-          "nur lokal erreichbar"
-        ]
-      ],
-      "universeKicker": "So hängt es zusammen",
-      "universeTitle": "Ein Control Center. Viele Werkzeuge.",
-      "universeText": "SYNTH.CONTROL ist der Starter. Er installiert, startet, stoppt und überwacht die anderen Werkzeuge mit einem Tipp. Jedes Werkzeug ist ein eigenes öffentliches Repository und läuft auch allein.",
-      "projectsKicker": "Projekte",
-      "projectsTitle": "Die Werkzeuge",
-      "projectsText": "Jedes Werkzeug ist ein kleiner Node.js-Dienst ohne Abhängigkeiten. Open Source unter Apache-2.0.",
-      "all": "Alle",
-      "soon": "Bald verfügbar",
-      "beta": "Beta",
-      "readMore": "Details",
-      "repo": "Repository",
-      "architectKicker": "Der Architekt",
-      "architectTitle": "Ich baue die Verbindung dazwischen.",
-      "architectText": "Ein Gerät sendet ein Signal. Eine Anwendung wartet darauf. Dazwischen liegt meine Arbeit: Hardware, Software, Schnittstellen und Automatisierung, als ein System gedacht. Ich bin Salih Kurtlar, selbstständiger Softwarearchitekt mit Hardwarewissen. Die Technologie dahinter heißt SYNTH.",
-      "principles": [
-        [
-          "Erst verstehen, dann bauen.",
-          "Jedes Projekt beginnt mit dem Ablauf, nicht mit dem Werkzeug."
-        ],
-        [
-          "Jede Verbindung ist prüfbar.",
-          "Schnittstellen mit klaren Rechten, Protokoll und Rückweg."
-        ],
-        [
-          "Lokal bleiben.",
-          "Dienste hören nur auf Loopback, Schreibzugriffe fragen nach, Geheimnisse bleiben auf deinem Gerät."
-        ],
-        [
-          "Nichts versteckt.",
-          "Open Source, kein Tracking, keine Konten."
-        ]
-      ],
-      "mainLink": "Mehr über meine Arbeit auf synthtechlabs.com",
-      "startKicker": "Loslegen",
-      "startTitle": "Drei Schritte auf deinem Handy.",
-      "startText": "Du brauchst ein Android-Handy mit Termux (aus F-Droid oder von GitHub, nicht aus dem Play Store). Kein Root, keine Cloud, keine Kosten.",
-      "steps": [
-        [
-          "Grundlagen installieren",
-          "pkg update && pkg upgrade -y\npkg install -y nodejs git"
-        ],
-        [
-          "Control Center holen",
-          "git clone https://github.com/SYNTHTECHLABS/synth-control.git\ncd synth-control\nbash install.sh"
-        ],
-        [
-          "Starten und öffnen",
-          "synth-control start\n# danach http://127.0.0.1:4900/ im Browser des Handys öffnen"
-        ]
-      ],
-      "startAfter": "Der Einrichtungsassistent zeigt dir einmalig dein Zugriffstoken. Im Dashboard installierst du jedes weitere Werkzeug mit einem Tipp.",
-      "copy": "Kopieren",
-      "copied": "Kopiert",
-      "footerTagline": "SYNTH Tech Labs · Der Architekt",
-      "imprint": "Impressum",
-      "privacy": "Datenschutz",
-      "contact": "Kontakt",
-      "noTracking": "Keine Cookies, kein Tracking, keine externen Anfragen.",
-      "licenseLine": "Alle Projekte sind Open Source unter der Apache-2.0-Lizenz.",
-      "page": {
-        "homeTitle": "SYNTH.UNIVERSE – Open-Source-Control-Center und Werkzeuge für Android & Termux",
-        "homeDesc": "SYNTH.UNIVERSE ist ein kostenloses Open-Source-Control-Center mit Werkzeugen für Android und Termux: Sicherungen, Gesundheitschecks, PayPal–Shopify-Tracking-Sync, Tasker-Brücken und mehr. Lokal, ohne Cloud.",
-        "projectsIndexTitle": "Alle SYNTH.UNIVERSE-Werkzeuge",
-        "back": "Alle Werkzeuge",
-        "install": "Installation",
-        "viaControl": "Über das Control Center",
-        "viaControlText": "SYNTH.CONTROL öffnen, im Reiter Universe bei {name} auf Installieren tippen. Es startet auf Port {port}.",
-        "standalone": "Einzeln",
-        "requirements": "Voraussetzungen",
-        "reqDefault": "Android mit Termux und Node.js 18 oder neuer. Keine npm-Pakete.",
-        "highlights": "Was es kann",
-        "related": "Verwandte Werkzeuge",
-        "license": "Lizenz",
-        "licenseValue": "Apache-2.0",
-        "status": "Status",
-        "port": "Port",
-        "notPublished": "Dieses Werkzeug wird für die Veröffentlichung vorbereitet. Sobald das Repository öffentlich ist, wird es hier verlinkt.",
-        "sourceCode": "Quellcode auf GitHub",
-        "notFoundTitle": "Seite nicht gefunden",
-        "notFoundText": "Diese Seite gibt es nicht. Zurück zur Startseite."
-      }
-    }
+  "ai": {
+   "en": "AI & Assistance",
+   "de": "KI & Assistenz"
   },
-  "projects": [
-    {
-      "slug": "control",
-      "repo": "synth-control",
-      "published": true,
-      "core": true,
-      "port": 4900,
-      "category": "control",
-      "status": "beta",
-      "icon": "🛰️",
-      "name": "SYNTH.CONTROL",
-      "en": {
-        "tagline": "The control center — installs, starts and manages all tools.",
-        "title": "SYNTH.CONTROL – Android control center for Termux services",
-        "desc": "Free open-source control center for Android and Termux: install, start, stop and monitor your local services and the SYNTH tools from one web dashboard on your phone.",
-        "summary": "SYNTH.CONTROL is a web dashboard that runs on your phone. It registers your local Termux services, shows their live status and lets you start, stop and restart them. It is also the launcher for the other SYNTH tools: browse the catalog, install a tool with one tap, remove it again, change its port.",
-        "features": [
-          "Start, stop and restart registered services with live status (running, stopped, foreign process on the port)",
-          "Universe launcher: catalog, one-tap install from GitHub, removal and port settings",
-          "Two themes: SYNTH-Architect and Jarvis",
-          "Binds to 127.0.0.1 only; actions need an access token and a matching browser origin",
-          "Services start as an argument list, never through a shell",
-          "Pure Node.js, no dependencies, no npm install"
-        ]
+  "business": {
+   "en": "Business & Commerce",
+   "de": "Handel & Geschäft"
+  },
+  "infrastructure": {
+   "en": "Build & Infrastructure",
+   "de": "Bau & Infrastruktur"
+  },
+  "hardware": {
+   "en": "Hardware & Devices",
+   "de": "Hardware & Geräte"
+  }
+ },
+ "ui": {
+  "en": {
+   "lang": "en",
+   "htmlLang": "en",
+   "otherLang": "de",
+   "otherLabel": "Deutsch",
+   "nav": {
+    "universe": "Universe",
+    "projects": "Projects",
+    "architect": "The Architect",
+    "start": "Get started"
+   },
+   "skip": "Skip to content",
+   "heroKicker": "SYNTH.UNIVERSE · open source",
+   "heroTitle": "Build your own<br>mobile infrastructure.",
+   "heroText": "A control center and a set of tools for Android and Termux: backups, health checks, shop automation, device bridges. Everything runs on your phone, everything is public, everything is free.",
+   "ctaPrimary": "Get the Control Center",
+   "ctaSecondary": "Browse the tools",
+   "facts": [
+    [
+     "{n}",
+     "public tools"
+    ],
+    [
+     "Apache-2.0",
+     "license"
+    ],
+    [
+     "0",
+     "cloud accounts needed"
+    ],
+    [
+     "127.0.0.1",
+     "loopback only"
+    ]
+   ],
+   "universeKicker": "How it fits together",
+   "universeTitle": "One control center. Many tools.",
+   "universeText": "SYNTH.CONTROL is the launcher. It installs, starts, stops and watches the other tools with one tap. Each tool is its own public repository and also runs on its own.",
+   "projectsKicker": "Projects",
+   "projectsTitle": "The tools",
+   "projectsText": "Every tool is a small Node.js service without dependencies. Open source under Apache-2.0.",
+   "all": "All",
+   "soon": "Coming soon",
+   "beta": "Beta",
+   "readMore": "Details",
+   "repo": "Repository",
+   "architectKicker": "The Architect",
+   "architectTitle": "I build the connection in between.",
+   "architectText": "A device sends a signal. An application is waiting for it. In between sits my work: hardware, software, interfaces and automation, thought of as one system. I am Salih Kurtlar, a self-employed software architect with hardware know-how. The technology behind it is called SYNTH.",
+   "principles": [
+    [
+     "Understand first, then build.",
+     "Every project starts with the process, not with the tool."
+    ],
+    [
+     "Every connection can be checked.",
+     "Interfaces with clear permissions, a log and a way back."
+    ],
+    [
+     "Keep it local.",
+     "Services bind to loopback, write actions ask for confirmation, secrets stay on your device."
+    ],
+    [
+     "Nothing hidden.",
+     "Open source, no tracking, no accounts."
+    ]
+   ],
+   "mainLink": "More about my work at synthtechlabs.com",
+   "startKicker": "Get started",
+   "startTitle": "Three steps on your phone.",
+   "startText": "You need an Android phone with Termux (from F-Droid or GitHub, not the Play Store). No root, no cloud, no cost.",
+   "steps": [
+    [
+     "Install the basics",
+     "pkg update && pkg upgrade -y\npkg install -y nodejs git"
+    ],
+    [
+     "Get the Control Center",
+     "git clone https://github.com/SYNTHTECHLABS/synth-control.git\ncd synth-control\nbash install.sh"
+    ],
+    [
+     "Start and open it",
+     "synth-control start\n# then open http://127.0.0.1:4900/ in the phone browser"
+    ]
+   ],
+   "startAfter": "The setup wizard shows your access token once. From the dashboard you can install every other tool with one tap.",
+   "copy": "Copy",
+   "copied": "Copied",
+   "footerTagline": "SYNTH Tech Labs · The Architect",
+   "imprint": "Legal notice",
+   "privacy": "Privacy",
+   "contact": "Contact",
+   "noTracking": "No cookies, no tracking, no external requests.",
+   "licenseLine": "All projects are open source under the Apache-2.0 license.",
+   "page": {
+    "homeTitle": "SYNTH.UNIVERSE – open-source control center and tools for Android & Termux",
+    "homeDesc": "SYNTH.UNIVERSE is a free, open-source control center and a set of tools for Android and Termux: backups, health checks, PayPal–Shopify tracking sync, Tasker bridges and more. Local, no cloud.",
+    "projectsIndexTitle": "All SYNTH.UNIVERSE tools",
+    "back": "All tools",
+    "install": "Install",
+    "viaControl": "Through the Control Center",
+    "viaControlText": "Open SYNTH.CONTROL, go to the Universe tab and tap Install on {name}. It starts on port {port}.",
+    "standalone": "Stand-alone",
+    "requirements": "Requirements",
+    "reqDefault": "Android with Termux and Node.js 18 or newer. No npm packages.",
+    "highlights": "What it does",
+    "related": "Related tools",
+    "license": "License",
+    "licenseValue": "Apache-2.0",
+    "status": "Status",
+    "port": "Port",
+    "notPublished": "This tool is being prepared for release. The repository will be linked here as soon as it is public.",
+    "sourceCode": "Source code on GitHub",
+    "notFoundTitle": "Page not found",
+    "notFoundText": "This page does not exist. Go back to the start page."
+   }
+  },
+  "de": {
+   "lang": "de",
+   "htmlLang": "de",
+   "otherLang": "en",
+   "otherLabel": "English",
+   "nav": {
+    "universe": "Universe",
+    "projects": "Projekte",
+    "architect": "Der Architekt",
+    "start": "Loslegen"
+   },
+   "skip": "Zum Inhalt springen",
+   "heroKicker": "SYNTH.UNIVERSE · Open Source",
+   "heroTitle": "Baue deine eigene<br>mobile Infrastruktur.",
+   "heroText": "Ein Control Center und eine Reihe von Werkzeugen für Android und Termux: Sicherungen, Gesundheitschecks, Shop-Automatisierung, Geräte-Brücken. Alles läuft auf deinem Handy, alles ist öffentlich, alles ist kostenlos.",
+   "ctaPrimary": "Control Center holen",
+   "ctaSecondary": "Werkzeuge ansehen",
+   "facts": [
+    [
+     "{n}",
+     "öffentliche Werkzeuge"
+    ],
+    [
+     "Apache-2.0",
+     "Lizenz"
+    ],
+    [
+     "0",
+     "Cloud-Konten nötig"
+    ],
+    [
+     "127.0.0.1",
+     "nur lokal erreichbar"
+    ]
+   ],
+   "universeKicker": "So hängt es zusammen",
+   "universeTitle": "Ein Control Center. Viele Werkzeuge.",
+   "universeText": "SYNTH.CONTROL ist der Starter. Er installiert, startet, stoppt und überwacht die anderen Werkzeuge mit einem Tipp. Jedes Werkzeug ist ein eigenes öffentliches Repository und läuft auch allein.",
+   "projectsKicker": "Projekte",
+   "projectsTitle": "Die Werkzeuge",
+   "projectsText": "Jedes Werkzeug ist ein kleiner Node.js-Dienst ohne Abhängigkeiten. Open Source unter Apache-2.0.",
+   "all": "Alle",
+   "soon": "Bald verfügbar",
+   "beta": "Beta",
+   "readMore": "Details",
+   "repo": "Repository",
+   "architectKicker": "Der Architekt",
+   "architectTitle": "Ich baue die Verbindung dazwischen.",
+   "architectText": "Ein Gerät sendet ein Signal. Eine Anwendung wartet darauf. Dazwischen liegt meine Arbeit: Hardware, Software, Schnittstellen und Automatisierung, als ein System gedacht. Ich bin Salih Kurtlar, selbstständiger Softwarearchitekt mit Hardwarewissen. Die Technologie dahinter heißt SYNTH.",
+   "principles": [
+    [
+     "Erst verstehen, dann bauen.",
+     "Jedes Projekt beginnt mit dem Ablauf, nicht mit dem Werkzeug."
+    ],
+    [
+     "Jede Verbindung ist prüfbar.",
+     "Schnittstellen mit klaren Rechten, Protokoll und Rückweg."
+    ],
+    [
+     "Lokal bleiben.",
+     "Dienste hören nur auf Loopback, Schreibzugriffe fragen nach, Geheimnisse bleiben auf deinem Gerät."
+    ],
+    [
+     "Nichts versteckt.",
+     "Open Source, kein Tracking, keine Konten."
+    ]
+   ],
+   "mainLink": "Mehr über meine Arbeit auf synthtechlabs.com",
+   "startKicker": "Loslegen",
+   "startTitle": "Drei Schritte auf deinem Handy.",
+   "startText": "Du brauchst ein Android-Handy mit Termux (aus F-Droid oder von GitHub, nicht aus dem Play Store). Kein Root, keine Cloud, keine Kosten.",
+   "steps": [
+    [
+     "Grundlagen installieren",
+     "pkg update && pkg upgrade -y\npkg install -y nodejs git"
+    ],
+    [
+     "Control Center holen",
+     "git clone https://github.com/SYNTHTECHLABS/synth-control.git\ncd synth-control\nbash install.sh"
+    ],
+    [
+     "Starten und öffnen",
+     "synth-control start\n# danach http://127.0.0.1:4900/ im Browser des Handys öffnen"
+    ]
+   ],
+   "startAfter": "Der Einrichtungsassistent zeigt dir einmalig dein Zugriffstoken. Im Dashboard installierst du jedes weitere Werkzeug mit einem Tipp.",
+   "copy": "Kopieren",
+   "copied": "Kopiert",
+   "footerTagline": "SYNTH Tech Labs · Der Architekt",
+   "imprint": "Impressum",
+   "privacy": "Datenschutz",
+   "contact": "Kontakt",
+   "noTracking": "Keine Cookies, kein Tracking, keine externen Anfragen.",
+   "licenseLine": "Alle Projekte sind Open Source unter der Apache-2.0-Lizenz.",
+   "page": {
+    "homeTitle": "SYNTH.UNIVERSE – Open-Source-Control-Center und Werkzeuge für Android & Termux",
+    "homeDesc": "SYNTH.UNIVERSE ist ein kostenloses Open-Source-Control-Center mit Werkzeugen für Android und Termux: Sicherungen, Gesundheitschecks, PayPal–Shopify-Tracking-Sync, Tasker-Brücken und mehr. Lokal, ohne Cloud.",
+    "projectsIndexTitle": "Alle SYNTH.UNIVERSE-Werkzeuge",
+    "back": "Alle Werkzeuge",
+    "install": "Installation",
+    "viaControl": "Über das Control Center",
+    "viaControlText": "SYNTH.CONTROL öffnen, im Reiter Universe bei {name} auf Installieren tippen. Es startet auf Port {port}.",
+    "standalone": "Einzeln",
+    "requirements": "Voraussetzungen",
+    "reqDefault": "Android mit Termux und Node.js 18 oder neuer. Keine npm-Pakete.",
+    "highlights": "Was es kann",
+    "related": "Verwandte Werkzeuge",
+    "license": "Lizenz",
+    "licenseValue": "Apache-2.0",
+    "status": "Status",
+    "port": "Port",
+    "notPublished": "Dieses Werkzeug wird für die Veröffentlichung vorbereitet. Sobald das Repository öffentlich ist, wird es hier verlinkt.",
+    "sourceCode": "Quellcode auf GitHub",
+    "notFoundTitle": "Seite nicht gefunden",
+    "notFoundText": "Diese Seite gibt es nicht. Zurück zur Startseite."
+   }
+  }
+ },
+ "projects": [
+  {
+   "slug": "control",
+   "repo": "synth-control",
+   "published": true,
+   "core": true,
+   "port": 4900,
+   "category": "control",
+   "status": "beta",
+   "icon": "🛰️",
+   "name": "SYNTH.CONTROL",
+   "en": {
+    "tagline": "The control center — installs, starts and manages all tools.",
+    "title": "SYNTH.CONTROL – Android control center for Termux services",
+    "desc": "Free open-source control center for Android and Termux: install, start, stop and monitor your local services and the SYNTH tools from one web dashboard on your phone.",
+    "summary": "SYNTH.CONTROL is a web dashboard that runs on your phone. It registers your local Termux services, shows their live status and lets you start, stop and restart them. It is also the launcher for the other SYNTH tools: browse the catalog, install a tool with one tap, remove it again, change its port.",
+    "features": [
+     "Start, stop and restart registered services with live status (running, stopped, foreign process on the port)",
+     "Universe launcher: catalog, one-tap install from GitHub, removal and port settings",
+     "Two themes: SYNTH-Architect and Jarvis",
+     "Binds to 127.0.0.1 only; actions need an access token and a matching browser origin",
+     "Services start as an argument list, never through a shell",
+     "Pure Node.js, no dependencies, no npm install"
+    ]
+   },
+   "de": {
+    "tagline": "Das Control Center – installiert, startet und verwaltet alle Werkzeuge.",
+    "title": "SYNTH.CONTROL – Android-Control-Center für Termux-Dienste",
+    "desc": "Kostenloses Open-Source-Control-Center für Android und Termux: lokale Dienste und die SYNTH-Werkzeuge in einem Web-Dashboard auf dem Handy installieren, starten, stoppen und überwachen.",
+    "summary": "SYNTH.CONTROL ist ein Web-Dashboard, das auf deinem Handy läuft. Es verwaltet deine lokalen Termux-Dienste, zeigt den Live-Status und startet, stoppt und startet sie neu. Es ist zugleich der Starter für die anderen SYNTH-Werkzeuge: Katalog ansehen, ein Werkzeug mit einem Tipp installieren, wieder entfernen, Port ändern.",
+    "features": [
+     "Registrierte Dienste starten, stoppen und neu starten, mit Live-Status (läuft, gestoppt, fremder Prozess auf dem Port)",
+     "Universe-Starter: Katalog, Ein-Tipp-Installation von GitHub, Entfernen und Port-Einstellungen",
+     "Zwei Designs: SYNTH-Architect und Jarvis",
+     "Hört nur auf 127.0.0.1; Aktionen brauchen ein Zugriffstoken und passenden Browser-Ursprung",
+     "Dienste starten als Argumentliste, nie über eine Shell",
+     "Reines Node.js, keine Abhängigkeiten, kein npm install"
+    ]
+   }
+  },
+  {
+   "slug": "paypal-sync",
+   "repo": "synth-paypal-sync",
+   "published": true,
+   "port": 4918,
+   "category": "business",
+   "status": "beta",
+   "icon": "💳",
+   "name": "SYNTH.PAYPAL SYNC",
+   "en": {
+    "tagline": "Shopify tracking numbers into PayPal, checked and automatic.",
+    "title": "SYNTH.PAYPAL SYNC – sync Shopify tracking numbers to PayPal (open source)",
+    "desc": "Free open-source tool that reads tracking numbers and carriers from shipped Shopify orders, lets PayPal confirm the payment and adds the tracking (PayPal Add Tracking). Includes a guide to create your own PayPal and Shopify API keys. Demo mode, runs locally.",
+    "summary": "SYNTH.PAYPAL SYNC reads the tracking numbers and carriers of shipped Shopify orders, finds the PayPal payment of each order, has PayPal confirm it and then adds the tracking through PayPal's Add Tracking. Tracking on the payment improves seller protection and helps with disputes. Nothing is guessed: orders without a confirmed PayPal payment are skipped and listed with the reason. It runs on your own device with your own credentials.",
+    "features": [
+     "Shopify → PayPal Add Tracking with a setup wizard",
+     "Works with new Shopify apps from the Dev Dashboard (Client ID and secret) and with old custom-app tokens",
+     "Carrier is taken from Shopify automatically; fixed default or a choice per shipment is possible",
+     "PayPal confirms every payment before anything is written; trackers that already exist are skipped",
+     "Demo mode with sample data and no network access, to try it safely",
+     "Write actions only after you confirm the plan, each one read back from PayPal"
+    ],
+    "guide": {
+     "id": "api-keys",
+     "title": "Create your PayPal and Shopify API keys",
+     "intro": "Live mode needs two credentials that you create yourself, once. Demo mode needs none. Both stay on your device. Try PayPal's Sandbox first, then switch to Live.",
+     "blocks": [
+      {
+       "h": "PayPal: REST app (client ID and secret)",
+       "steps": [
+        "Log in at developer.paypal.com/dashboard with your normal PayPal account.",
+        "Choose Sandbox for testing or Live for real data at the top of the page.",
+        "Open Apps & Credentials and click Create App. Give it a name such as \"SYNTH Tracking Sync\" and pick the app type Merchant.",
+        "Copy the Client ID and the Secret. These are the two PayPal values for the setup wizard. Transaction Search is not needed."
+       ]
       },
-      "de": {
-        "tagline": "Das Control Center – installiert, startet und verwaltet alle Werkzeuge.",
-        "title": "SYNTH.CONTROL – Android-Control-Center für Termux-Dienste",
-        "desc": "Kostenloses Open-Source-Control-Center für Android und Termux: lokale Dienste und die SYNTH-Werkzeuge in einem Web-Dashboard auf dem Handy installieren, starten, stoppen und überwachen.",
-        "summary": "SYNTH.CONTROL ist ein Web-Dashboard, das auf deinem Handy läuft. Es verwaltet deine lokalen Termux-Dienste, zeigt den Live-Status und startet, stoppt und startet sie neu. Es ist zugleich der Starter für die anderen SYNTH-Werkzeuge: Katalog ansehen, ein Werkzeug mit einem Tipp installieren, wieder entfernen, Port ändern.",
-        "features": [
-          "Registrierte Dienste starten, stoppen und neu starten, mit Live-Status (läuft, gestoppt, fremder Prozess auf dem Port)",
-          "Universe-Starter: Katalog, Ein-Tipp-Installation von GitHub, Entfernen und Port-Einstellungen",
-          "Zwei Designs: SYNTH-Architect und Jarvis",
-          "Hört nur auf 127.0.0.1; Aktionen brauchen ein Zugriffstoken und passenden Browser-Ursprung",
-          "Dienste starten als Argumentliste, nie über eine Shell",
-          "Reines Node.js, keine Abhängigkeiten, kein npm install"
-        ]
-      }
-    },
-    {
-      "slug": "paypal-sync",
-      "repo": "synth-paypal-sync",
-      "published": true,
-      "port": 4918,
-      "category": "business",
-      "status": "beta",
-      "icon": "💳",
-      "name": "SYNTH.PAYPAL SYNC",
-      "en": {
-        "tagline": "Shopify tracking numbers into PayPal, automatically.",
-        "title": "SYNTH.PAYPAL SYNC – sync Shopify tracking numbers to PayPal (open source)",
-        "desc": "Free open-source tool that reads tracking numbers from fulfilled Shopify orders and adds them to the matching PayPal transaction (PayPal Add Tracking). Includes a guide to create your own PayPal and Shopify API keys. Demo mode, runs locally.",
-        "summary": "SYNTH.PAYPAL SYNC reads the tracking numbers of fulfilled Shopify orders and writes them to the matching PayPal transaction through PayPal's Add Tracking. Tracking on the transaction improves seller protection and helps with disputes. It runs on your own device with your own credentials.",
-        "features": [
-          "Shopify → PayPal Add Tracking with a setup wizard",
-          "Demo mode with sample data and no network access, to try it safely",
-          "Live mode with your own PayPal and Shopify credentials, stored locally with mode 0600",
-          "Write actions only after you confirm the plan",
-          "Runs on its own or as a tool inside SYNTH.CONTROL"
-        ],
-        "guide": {
-          "id": "api-keys",
-          "title": "Create your PayPal and Shopify API keys",
-          "intro": "Live mode needs two credentials that you create yourself, once. Demo mode needs none. Both stay on your device. Try PayPal's Sandbox first, then switch to Live.",
-          "blocks": [
-            {
-              "h": "PayPal: REST app (client ID and secret)",
-              "steps": [
-                "Log in at developer.paypal.com/dashboard with your normal PayPal account.",
-                "Choose Sandbox for testing or Live for real data at the top of the page.",
-                "Open Apps & Credentials and click Create App. Give it a name such as \"SYNTH Tracking Sync\" and pick the app type Merchant.",
-                "Copy the Client ID and the Secret. These are the two PayPal values for the setup wizard.",
-                "In the app's features, enable Transaction Search if it is offered. PayPal returns transactions a few hours after payment and at most 31 days per query."
-              ]
-            },
-            {
-              "h": "Shopify: custom app (Admin API token)",
-              "steps": [
-                "In the Shopify Admin open Settings, Apps and sales channels, Develop apps. Allow custom app development if asked.",
-                "Create an app named for example \"SYNTH Tracking Sync\".",
-                "Under Configuration, Admin API integration, tick the scopes read_orders and read_fulfillments (and read_merchant_managed_fulfillment_orders if shown).",
-                "Install the app and copy the Admin API access token. It starts with shpat_ and is shown only once.",
-                "In the wizard enter your shop domain (yourshop.myshopify.com) and the token. The default API version usually fits."
-              ]
-            },
-            {
-              "h": "Connect and check",
-              "steps": [
-                "In the setup wizard choose Live, fill in both blocks and press Test connection for each. Green means it works.",
-                "Create the plan first. It is a dry run that shows which tracking number goes to which PayPal transaction.",
-                "Only after you have reviewed the plan, tick the confirmation and transfer."
-              ]
-            }
-          ],
-          "note": "The client secret and the Shopify token are passwords. They are stored only in config.json on your device (mode 0600) and must never be committed or shared. If one leaks, revoke it in the PayPal or Shopify dashboard and create a new one. For matching, the PayPal invoice number should equal the Shopify order number, which is the case with most Shopify-PayPal integrations.",
-          "more": "Full guide in the repository"
-        }
+      {
+       "h": "Shopify: new app from the Dev Dashboard (Client ID and secret)",
+       "steps": [
+        "Open dev.shopify.com/dashboard and sign in with the account of the Shopify organization that owns your shop.",
+        "Click Apps, Create app and give it a name such as \"SYNTH Tracking Sync\".",
+        "Under Access add the scope read_orders (read_all_orders only if you need orders older than 60 days) and release the app version.",
+        "Install the app on your shop and approve the permissions.",
+        "Open the app's Settings and copy the Client ID and the Client secret.",
+        "In the wizard choose the new-app option and enter the shop domain (yourshop.myshopify.com), Client ID and Client secret. The tool exchanges them for a short-lived token by itself.",
+        "Important: this login only works when the app and the shop belong to the same Shopify organization. The error shop_not_permitted means they do not."
+       ]
       },
-      "de": {
-        "tagline": "Shopify-Sendungsnummern automatisch zu PayPal.",
-        "title": "SYNTH.PAYPAL SYNC – Shopify-Tracking-Nummern an PayPal übertragen (Open Source)",
-        "desc": "Kostenloses Open-Source-Werkzeug: liest Sendungsnummern versandter Shopify-Bestellungen und trägt sie bei der passenden PayPal-Transaktion ein (PayPal Add Tracking). Mit Anleitung, PayPal- und Shopify-API-Schlüssel selbst zu erstellen. Demo-Modus, läuft lokal.",
-        "summary": "SYNTH.PAYPAL SYNC liest die Sendungsnummern versandter Shopify-Bestellungen und schreibt sie über PayPals Add Tracking an die passende PayPal-Transaktion. Eine Sendungsverfolgung an der Transaktion verbessert den Verkäuferschutz und hilft bei Streitfällen. Es läuft auf deinem eigenen Gerät mit deinen eigenen Zugangsdaten.",
-        "features": [
-          "Shopify → PayPal Add Tracking mit Einrichtungsassistent",
-          "Demo-Modus mit Beispieldaten und ohne Netzwerkzugriff, zum gefahrlosen Ausprobieren",
-          "Live-Modus mit deinen eigenen PayPal- und Shopify-Zugangsdaten, lokal mit Modus 0600 gespeichert",
-          "Schreibzugriffe erst nach deiner Bestätigung des Plans",
-          "Läuft allein oder als Werkzeug in SYNTH.CONTROL"
-        ],
-        "guide": {
-          "id": "api-keys",
-          "title": "PayPal- und Shopify-API-Schlüssel selbst erstellen",
-          "intro": "Der Live-Modus braucht zwei Zugangsdaten, die du einmalig selbst anlegst. Der Demo-Modus braucht keine. Beide bleiben auf deinem Gerät. Probiere zuerst PayPals Sandbox aus und wechsle dann auf Live.",
-          "blocks": [
-            {
-              "h": "PayPal: REST-App (Client-ID und Secret)",
-              "steps": [
-                "Melde dich auf developer.paypal.com/dashboard mit deinem normalen PayPal-Konto an.",
-                "Wähle oben Sandbox zum Testen oder Live für echte Daten.",
-                "Öffne Apps & Credentials und klicke auf Create App. Vergib einen Namen wie „SYNTH Tracking Sync“ und wähle den App-Typ Merchant.",
-                "Kopiere die Client-ID und das Secret. Das sind die beiden PayPal-Werte für den Einrichtungsassistenten.",
-                "Aktiviere in den Funktionen der App Transaction Search, falls angeboten. PayPal liefert Transaktionen erst einige Stunden nach der Zahlung und höchstens 31 Tage pro Abfrage."
-              ]
-            },
-            {
-              "h": "Shopify: Custom App (Admin-API-Token)",
-              "steps": [
-                "Öffne im Shopify-Admin Einstellungen, Apps und Vertriebskanäle, Apps entwickeln. Erlaube die Entwicklung eigener Apps, falls gefragt.",
-                "Erstelle eine App, zum Beispiel „SYNTH Tracking Sync“.",
-                "Hake unter Konfiguration, Admin-API-Integration die Berechtigungen read_orders und read_fulfillments an (und read_merchant_managed_fulfillment_orders, falls angezeigt).",
-                "Installiere die App und kopiere das Admin-API-Zugriffstoken. Es beginnt mit shpat_ und wird nur einmal angezeigt.",
-                "Trage im Assistenten deine Shop-Domain (deinshop.myshopify.com) und das Token ein. Die Standard-API-Version passt meist."
-              ]
-            },
-            {
-              "h": "Verbinden und prüfen",
-              "steps": [
-                "Wähle im Einrichtungsassistenten Live, fülle beide Blöcke aus und drücke bei jedem auf Verbindung testen. Grün heißt: funktioniert.",
-                "Erstelle zuerst den Plan. Er ist ein Trockenlauf und zeigt, welche Sendungsnummer zu welcher PayPal-Transaktion gehört.",
-                "Erst wenn du den Plan geprüft hast, setze den Haken zur Bestätigung und übertrage."
-              ]
-            }
-          ],
-          "note": "Client-Secret und Shopify-Token sind Passwörter. Sie liegen nur in der config.json auf deinem Gerät (Modus 0600) und dürfen nie in ein Repository oder an andere gelangen. Bei einem Leck widerrufst du sie im PayPal- bzw. Shopify-Dashboard und erstellst neue. Für die Zuordnung sollte die PayPal-Rechnungsnummer der Shopify-Bestellnummer entsprechen, was bei den meisten Shopify-PayPal-Anbindungen der Fall ist.",
-          "more": "Ausführliche Anleitung im Repository"
-        }
-      }
-    },
-    {
-      "slug": "backup",
-      "repo": "synth-backup",
-      "published": true,
-      "port": 4910,
-      "category": "ops",
-      "status": "beta",
-      "icon": "💾",
-      "name": "SYNTH.BACKUP",
-      "en": {
-        "tagline": "Back up, verify, restore — without data loss.",
-        "title": "SYNTH.BACKUP – backup and restore center for Termux",
-        "desc": "Free open-source backup and restore center for Termux on Android: tar.gz backups with SHA-256 manifest, retention, restore into a separate folder, optional additive copy to your own cloud.",
-        "summary": "SYNTH.BACKUP backs up selected folders into local tar.gz archives with a SHA-256 manifest and keeps as many generations as you set. Restore always goes into a new, separate directory, so your source files are never overwritten.",
-        "features": [
-          "Local tar.gz backups with SHA-256 manifest and retention",
-          "Integrity check before every restore",
-          "Restore only into a new directory, never over the originals",
-          "No delete synchronization; an optional remote copy is additive (rclone copy, not sync)",
-          "Runs on its own or inside SYNTH.CONTROL"
-        ]
+      {
+       "h": "Shopify: old custom app (only if you already have one)",
+       "steps": [
+        "Custom apps can no longer be created in the shop admin. If you already have one, its Admin API access token (starts with shpat_) keeps working.",
+        "In the wizard choose the old-app option and enter the shop domain and the token. The scope is read_orders."
+       ]
       },
-      "de": {
-        "tagline": "Sichern, prüfen, wiederherstellen – ohne Datenverlust.",
-        "title": "SYNTH.BACKUP – Backup- und Wiederherstellungs-Center für Termux",
-        "desc": "Kostenloses Open-Source-Backup-Center für Termux auf Android: tar.gz-Sicherungen mit SHA-256-Manifest, Aufbewahrung, Wiederherstellung in einen getrennten Ordner, optional additive Kopie in die eigene Cloud.",
-        "summary": "SYNTH.BACKUP sichert ausgewählte Ordner in lokale tar.gz-Archive mit SHA-256-Manifest und behält so viele Generationen, wie du einstellst. Die Wiederherstellung geht immer in ein neues, getrenntes Verzeichnis, deine Quelldateien werden nie überschrieben.",
-        "features": [
-          "Lokale tar.gz-Sicherungen mit SHA-256-Manifest und Aufbewahrung",
-          "Integritätsprüfung vor jeder Wiederherstellung",
-          "Wiederherstellung nur in ein neues Verzeichnis, nie über die Originale",
-          "Keine Löschsynchronisation; eine optionale Fernkopie ist additiv (rclone copy, nicht sync)",
-          "Läuft allein oder in SYNTH.CONTROL"
-        ]
+      {
+       "h": "Carriers and connection check",
+       "steps": [
+        "You do not enter carriers. They are taken from Shopify (DHL, DPD, GLS, UPS, Colissimo and more). You can switch to one fixed carrier or change a single shipment in the plan.",
+        "In the setup wizard choose Live, fill in both blocks and press Test connection for each. Green means it works.",
+        "Create the plan first. It is a dry run that shows what would be transferred and why anything is skipped.",
+        "Only after you have reviewed the plan, tick the confirmation and transfer."
+       ]
       }
-    },
-    {
-      "slug": "health",
-      "repo": "synth-health",
-      "published": true,
-      "port": 4914,
-      "category": "ops",
-      "status": "beta",
-      "icon": "❤️‍🩹",
-      "name": "SYNTH.HEALTH",
-      "en": {
-        "tagline": "A watchdog over all services.",
-        "title": "SYNTH.HEALTH – service watchdog with Tasker alerts for Android",
-        "desc": "Free open-source watchdog for local services on Android and Termux: health checks with latency, history and an optional Tasker broadcast alert when something fails.",
-        "summary": "SYNTH.HEALTH checks a list of local health endpoints, shows OK or FAIL with latency and keeps a small history. The alert is off by default. When you enable it, a failed run fires an Android broadcast that a Tasker profile can turn into a notification or an announcement.",
-        "features": [
-          "Health checks with status and latency, configurable list of endpoints",
-          "Small run history",
-          "Optional alert through an Android broadcast for Tasker; off by default",
-          "The alert is a fixed argument list, no shell and no free-form command",
-          "Runs on its own or inside SYNTH.CONTROL"
-        ]
-      },
-      "de": {
-        "tagline": "Ein Wächter über alle Dienste.",
-        "title": "SYNTH.HEALTH – Dienst-Wächter mit Tasker-Alarm für Android",
-        "desc": "Kostenloser Open-Source-Wächter für lokale Dienste auf Android und Termux: Gesundheitschecks mit Latenz, Verlauf und optionalem Tasker-Broadcast-Alarm bei Ausfall.",
-        "summary": "SYNTH.HEALTH prüft eine Liste lokaler Health-Endpunkte, zeigt OK oder FAIL mit Latenz und führt einen kleinen Verlauf. Der Alarm ist standardmäßig aus. Schaltest du ihn ein, löst ein fehlgeschlagener Lauf einen Android-Broadcast aus, den ein Tasker-Profil in eine Benachrichtigung oder Ansage verwandeln kann.",
-        "features": [
-          "Gesundheitschecks mit Status und Latenz, frei konfigurierbare Endpunkte",
-          "Kleiner Lauf-Verlauf",
-          "Optionaler Alarm per Android-Broadcast für Tasker; standardmäßig aus",
-          "Der Alarm ist eine feste Argumentliste, keine Shell und kein freier Befehl",
-          "Läuft allein oder in SYNTH.CONTROL"
-        ]
-      }
-    },
-    {
-      "slug": "appbuilder",
-      "repo": "synth-appbuilder",
-      "published": true,
-      "port": 4912,
-      "category": "infrastructure",
-      "status": "beta",
-      "icon": "🧱",
-      "name": "SYNTH.APPBUILDER",
-      "en": {
-        "tagline": "Store URL in, signed Android APK out — local.",
-        "title": "SYNTH.APPBUILDER – turn a Shopify store URL into a signed Android APK",
-        "desc": "Open-source tool that turns a Shopify or https store URL into an installable, signed Android APK or AAB with a WebView wrapper, built locally on your device.",
-        "summary": "SYNTH.APPBUILDER wraps a store URL in a WebView app template and builds, signs, verifies and exports an installable APK or AAB, using a bundled Gradle setup on the device. Keystores stay local and are never part of a repository.",
-        "features": [
-          "WebView wrapper template for any https store",
-          "Bundled Gradle build, signing, verification and export",
-          "Runs locally; keystores never leave your device",
-          "Needs an Android toolchain on the device, see the requirements document in the repository"
-        ]
-      },
-      "de": {
-        "tagline": "Shop-URL rein, signierte Android-APK raus – lokal.",
-        "title": "SYNTH.APPBUILDER – aus einer Shopify-Shop-URL eine signierte Android-APK bauen",
-        "desc": "Open-Source-Werkzeug, das aus einer Shopify- oder https-Shop-URL eine installierbare, signierte Android-APK oder -AAB mit WebView-Hülle baut, lokal auf deinem Gerät.",
-        "summary": "SYNTH.APPBUILDER packt eine Shop-URL in eine WebView-App-Vorlage und baut, signiert, prüft und exportiert daraus eine installierbare APK oder AAB, mit einem mitgelieferten Gradle-Aufbau auf dem Gerät. Schlüsselspeicher bleiben lokal und liegen nie in einem Repository.",
-        "features": [
-          "WebView-Vorlage für jeden https-Shop",
-          "Mitgelieferter Gradle-Build, Signieren, Prüfen und Export",
-          "Läuft lokal; Schlüsselspeicher verlassen dein Gerät nicht",
-          "Braucht eine Android-Toolchain auf dem Gerät, siehe das Anforderungsdokument im Repository"
-        ]
-      }
-    },
-    {
-      "slug": "tasker-bridge",
-      "repo": "synth-tasker-bridge",
-      "published": true,
-      "port": 4913,
-      "category": "ops",
-      "status": "beta",
-      "icon": "🔗",
-      "name": "SYNTH.TASKER BRIDGE",
-      "en": {
-        "tagline": "Android & Tasker talk to the universe.",
-        "title": "SYNTH.TASKER BRIDGE – connect Tasker and Android intents to local services",
-        "desc": "Open-source bridge between Tasker, Android broadcasts and local Termux services: allowlisted broadcasts, a Tasker import folder and boot hooks.",
-        "summary": "SYNTH.TASKER BRIDGE connects Tasker and Android intents with the SYNTH services. Services can send allowlisted broadcasts that Tasker reacts to, and the bridge manages the folder that Tasker imports profiles from.",
-        "features": [
-          "Broadcasts only for actions on an allowlist (default prefix de.synth.claude.)",
-          "Import folder for ready-made Tasker profiles and tasks",
-          "Boot hooks",
-          "Runs on its own or inside SYNTH.CONTROL"
-        ]
-      },
-      "de": {
-        "tagline": "Android & Tasker sprechen mit dem Universum.",
-        "title": "SYNTH.TASKER BRIDGE – Tasker und Android-Intents mit lokalen Diensten verbinden",
-        "desc": "Open-Source-Brücke zwischen Tasker, Android-Broadcasts und lokalen Termux-Diensten: Broadcasts nur aus einer Erlaubnisliste, Tasker-Importordner und Boot-Hooks.",
-        "summary": "SYNTH.TASKER BRIDGE verbindet Tasker und Android-Intents mit den SYNTH-Diensten. Dienste können Broadcasts aus einer Erlaubnisliste senden, auf die Tasker reagiert, und die Brücke verwaltet den Ordner, aus dem Tasker Profile importiert.",
-        "features": [
-          "Broadcasts nur für Aktionen auf einer Erlaubnisliste (Standardpräfix de.synth.claude.)",
-          "Importordner für fertige Tasker-Profile und -Aufgaben",
-          "Boot-Hooks",
-          "Läuft allein oder in SYNTH.CONTROL"
-        ]
-      }
-    },
-    {
-      "slug": "tasker-gen",
-      "repo": "synth-tasker-gen",
-      "published": true,
-      "port": 4921,
-      "category": "ai",
-      "status": "beta",
-      "icon": "🧩",
-      "name": "SYNTH.TASKER GEN",
-      "en": {
-        "tagline": "Turn plain language into importable Tasker tasks.",
-        "title": "SYNTH.TASKER GEN – generate Tasker tasks from plain language with Gemini CLI",
-        "desc": "Open-source tool that uses your own Gemini CLI (read-only) to generate Tasker tasks from a description, lets you review them and saves a .tsk.xml into the Tasker import folder.",
-        "summary": "Describe what Tasker should do. SYNTH.TASKER GEN asks your own Gemini CLI in read-only mode to draft the task, shows you the result for review and, after you confirm, saves a .tsk.xml file into the Tasker import folder. It stores no API keys.",
-        "features": [
-          "Plain-language description to Tasker task",
-          "Uses your own Gemini CLI in read-only mode; stores no keys",
-          "Review first, save only after confirmation",
-          "Requires Gemini CLI and Tasker"
-        ]
-      },
-      "de": {
-        "tagline": "Aus normaler Sprache importierbare Tasker-Aufgaben machen.",
-        "title": "SYNTH.TASKER GEN – Tasker-Aufgaben aus normaler Sprache mit Gemini CLI erzeugen",
-        "desc": "Open-Source-Werkzeug, das mit deiner eigenen Gemini CLI (nur lesend) aus einer Beschreibung Tasker-Aufgaben erzeugt, dich prüfen lässt und eine .tsk.xml in den Tasker-Importordner speichert.",
-        "summary": "Beschreibe, was Tasker tun soll. SYNTH.TASKER GEN lässt deine eigene Gemini CLI im Nur-Lese-Modus die Aufgabe entwerfen, zeigt dir das Ergebnis zur Prüfung und speichert nach deiner Bestätigung eine .tsk.xml in den Tasker-Importordner. Es speichert keine API-Schlüssel.",
-        "features": [
-          "Beschreibung in normaler Sprache wird zur Tasker-Aufgabe",
-          "Nutzt deine eigene Gemini CLI im Nur-Lese-Modus; speichert keine Schlüssel",
-          "Erst prüfen, speichern nur nach Bestätigung",
-          "Braucht Gemini CLI und Tasker"
-        ]
-      }
-    },
-    {
-      "slug": "gemini-gateway",
-      "repo": "synth-gemini-gateway",
-      "published": true,
-      "port": 4911,
-      "category": "ai",
-      "status": "beta",
-      "icon": "✨",
-      "name": "SYNTH.GEMINI GATEWAY",
-      "en": {
-        "tagline": "A safe gateway to the Gemini CLI.",
-        "title": "SYNTH.GEMINI GATEWAY – job queue and safe gateway for the Gemini CLI",
-        "desc": "Open-source job queue in front of your locally installed Gemini CLI: read-only plan mode, rate-limit cooldown, token protection and no stored keys.",
-        "summary": "SYNTH.GEMINI GATEWAY puts a job queue in front of the Gemini CLI installed on your device, so other tools can use it safely. It runs the CLI in read-only plan mode, backs off after a 429 rate limit, and protects the API with a token. It stores no keys.",
-        "features": [
-          "Job queue in front of the local Gemini CLI",
-          "Read-only plan mode",
-          "Cooldown after 429 rate limits",
-          "Token-protected, loopback only, stores no keys"
-        ]
-      },
-      "de": {
-        "tagline": "Ein sicheres Tor zur Gemini CLI.",
-        "title": "SYNTH.GEMINI GATEWAY – Warteschlange und sicheres Gateway für die Gemini CLI",
-        "desc": "Open-Source-Warteschlange vor deiner lokal installierten Gemini CLI: Nur-Lese-Planmodus, Abkühlzeit bei Ratenlimit, Tokenschutz und keine gespeicherten Schlüssel.",
-        "summary": "SYNTH.GEMINI GATEWAY stellt eine Warteschlange vor die Gemini CLI auf deinem Gerät, damit andere Werkzeuge sie sicher nutzen können. Es startet die CLI im Nur-Lese-Planmodus, wartet nach einem 429-Ratenlimit ab und schützt die Schnittstelle mit einem Token. Es speichert keine Schlüssel.",
-        "features": [
-          "Warteschlange vor der lokalen Gemini CLI",
-          "Nur-Lese-Planmodus",
-          "Abkühlzeit nach 429-Ratenlimits",
-          "Tokengeschützt, nur Loopback, speichert keine Schlüssel"
-        ]
-      }
-    },
-    {
-      "slug": "claude-bridge",
-      "repo": "synth-claude-bridge",
-      "published": true,
-      "port": 4922,
-      "category": "ops",
-      "status": "beta",
-      "icon": "🤖",
-      "name": "SYNTH.CLAUDE BRIDGE",
-      "en": {
-        "tagline": "Wire Tasker to Claude Code, both ways.",
-        "title": "SYNTH.CLAUDE BRIDGE – two-way Tasker and Claude Code link for Android",
-        "desc": "Open-source link between Tasker and Claude Code on Android: allowlisted broadcasts to the phone, an inbox folder from the phone, and ready-to-import Tasker profiles.",
-        "summary": "SYNTH.CLAUDE BRIDGE connects Tasker and Claude Code in both directions. Claude Code reaches the phone through allowlisted Android broadcasts. The phone reaches Claude Code through an inbox folder whose content is never run automatically. Ready-to-import Tasker profiles are included.",
-        "features": [
-          "Claude Code to phone: allowlisted am broadcast, argument list only",
-          "Phone to Claude Code: inbox folder, never auto-run",
-          "Ready-to-import Tasker profiles",
-          "Requires Termux, Claude Code and Tasker"
-        ]
-      },
-      "de": {
-        "tagline": "Tasker und Claude Code verbinden, in beide Richtungen.",
-        "title": "SYNTH.CLAUDE BRIDGE – Tasker und Claude Code auf Android in beide Richtungen verbinden",
-        "desc": "Open-Source-Verbindung zwischen Tasker und Claude Code auf Android: Broadcasts aus einer Erlaubnisliste zum Handy, ein Eingangsordner vom Handy und importierbare Tasker-Profile.",
-        "summary": "SYNTH.CLAUDE BRIDGE verbindet Tasker und Claude Code in beide Richtungen. Claude Code erreicht das Handy über Android-Broadcasts aus einer Erlaubnisliste. Das Handy erreicht Claude Code über einen Eingangsordner, dessen Inhalt nie automatisch ausgeführt wird. Importierbare Tasker-Profile sind dabei.",
-        "features": [
-          "Claude Code zum Handy: am broadcast aus einer Erlaubnisliste, nur als Argumentliste",
-          "Handy zu Claude Code: Eingangsordner, nie automatisch ausgeführt",
-          "Importierbare Tasker-Profile",
-          "Braucht Termux, Claude Code und Tasker"
-        ]
-      }
-    },
-    {
-      "slug": "m5-flasher",
-      "repo": "synth-m5-flasher",
-      "published": true,
-      "port": 37860,
-      "category": "hardware",
-      "status": "beta",
-      "icon": "⚡",
-      "name": "SYNTH.M5 FLASHER",
-      "en": {
-        "tagline": "Read, back up and flash M5Stack ESP32-S3 devices from your phone.",
-        "title": "SYNTH.M5 FLASHER – back up and flash M5Stack ESP32-S3 devices over WebUSB",
-        "desc": "Open-source browser flasher for M5Stack ESP32-S3 devices (StickS3, AtomS3R-CAM): read and back up the flash with MD5 checks, write images with a backup lock. Works on Android with WebUSB.",
-        "summary": "SYNTH.M5 FLASHER reads, backs up and writes the flash of M5Stack ESP32-S3 devices straight from a phone browser over USB, and includes a Termux bridge for esptool.",
-        "features": [
-          "Reads the flash in checked halves (chip-side MD5)",
-          "Writing is locked until a backup exists, with two typed confirmations",
-          "WebUSB on Android; Termux bridge for esptool"
-        ]
-      },
-      "de": {
-        "tagline": "M5Stack-ESP32-S3-Geräte vom Handy aus lesen, sichern und flashen.",
-        "title": "SYNTH.M5 FLASHER – M5Stack-ESP32-S3-Geräte per WebUSB sichern und flashen",
-        "desc": "Open-Source-Browser-Flasher für M5Stack-ESP32-S3-Geräte (StickS3, AtomS3R-CAM): Flash mit MD5-Prüfung lesen und sichern, Abbilder mit Sicherungssperre schreiben. Läuft auf Android per WebUSB.",
-        "summary": "SYNTH.M5 FLASHER liest, sichert und beschreibt den Flash von M5Stack-ESP32-S3-Geräten direkt im Handy-Browser über USB und bringt eine Termux-Brücke für esptool mit.",
-        "features": [
-          "Liest den Flash in geprüften Hälften (MD5 im Chip)",
-          "Schreiben ist gesperrt, bis eine Sicherung existiert, mit zwei getippten Bestätigungen",
-          "WebUSB auf Android; Termux-Brücke für esptool"
-        ]
-      }
-    },
-    {
-      "slug": "m5-hub",
-      "repo": "synth-m5-hub",
-      "published": true,
-      "port": 37855,
-      "category": "hardware",
-      "status": "beta",
-      "icon": "📡",
-      "name": "SYNTH.M5 HUB",
-      "en": {
-        "tagline": "A local hub for M5Stack sticks and cameras on your phone's hotspot.",
-        "title": "SYNTH.M5 HUB – local hub for M5Stack StickS3 and AtomS3R cameras",
-        "desc": "Open-source local hub for M5Stack StickS3 and AtomS3R-CAM on Android: finds the stick, connects devices to your phone's hotspot over a private encrypted link, shows the camera live without a cloud.",
-        "summary": "SYNTH.M5 HUB runs on your phone under Termux. It connects M5Stack nodes to the phone's own hotspot over a private TLS-PSK link, finds and manages a StickS3 with M5Launcher, and shows the camera live view locally, without any cloud.",
-        "features": [
-          "Private TLS-PSK link to each node, one key per device",
-          "Finds the StickS3 on the hotspot and connects automatically",
-          "Camera live view without cloud or memory card",
-          "Password-protected web UI on loopback"
-        ]
-      },
-      "de": {
-        "tagline": "Ein lokaler Hub für M5Stack-Sticks und -Kameras im Hotspot deines Handys.",
-        "title": "SYNTH.M5 HUB – lokaler Hub für M5Stack StickS3 und AtomS3R-Kameras",
-        "desc": "Open-Source-Hub für M5Stack StickS3 und AtomS3R-CAM auf Android: findet den Stick, verbindet Geräte über eine private verschlüsselte Verbindung mit dem Hotspot deines Handys, zeigt die Kamera live ohne Cloud.",
-        "summary": "SYNTH.M5 HUB läuft auf deinem Handy unter Termux. Er verbindet M5Stack-Knoten über eine private TLS-PSK-Verbindung mit dem eigenen Hotspot des Handys, findet und verwaltet einen StickS3 mit M5Launcher und zeigt das Kamerabild lokal, ganz ohne Cloud.",
-        "features": [
-          "Private TLS-PSK-Verbindung zu jedem Knoten, ein Schlüssel pro Gerät",
-          "Findet den StickS3 im Hotspot und verbindet automatisch",
-          "Kamerabild ohne Cloud und ohne Speicherkarte",
-          "Passwortgeschützte Weboberfläche nur auf Loopback"
-        ]
-      }
+     ],
+     "note": "The client secret and the tokens are passwords. They are stored only in config.json on your device (mode 0600) and must never be committed or shared. If one leaks, rotate it in the PayPal or Shopify dashboard. The tool reads no customer data from Shopify. The PayPal reference comes from Shopify's payment receipt and is only a lead: PayPal must confirm it before anything is written.",
+     "more": "Full guide in the repository"
     }
-  ]
+   },
+   "de": {
+    "tagline": "Shopify-Sendungsnummern geprüft und automatisch zu PayPal.",
+    "title": "SYNTH.PAYPAL SYNC – Shopify-Tracking-Nummern an PayPal übertragen (Open Source)",
+    "desc": "Kostenloses Open-Source-Werkzeug: liest Sendungsnummern und Versanddienstleister versandter Shopify-Bestellungen, lässt PayPal die Zahlung bestätigen und trägt das Tracking ein (PayPal Add Tracking). Mit Anleitung, PayPal- und Shopify-API-Schlüssel selbst zu erstellen. Demo-Modus, läuft lokal.",
+    "summary": "SYNTH.PAYPAL SYNC liest Sendungsnummern und Versanddienstleister versandter Shopify-Bestellungen, findet die PayPal-Zahlung jeder Bestellung, lässt sie von PayPal bestätigen und trägt das Tracking über PayPals Add Tracking ein. Eine Sendungsverfolgung an der Zahlung verbessert den Verkäuferschutz und hilft bei Streitfällen. Es wird nichts geraten: Bestellungen ohne bestätigte PayPal-Zahlung werden übersprungen und mit Grund aufgelistet. Es läuft auf deinem eigenen Gerät mit deinen eigenen Zugangsdaten.",
+    "features": [
+     "Shopify → PayPal Add Tracking mit Einrichtungsassistent",
+     "Funktioniert mit neuen Shopify-Apps aus dem Dev Dashboard (Client-ID und Secret) und mit Tokens alter Custom Apps",
+     "Der Versanddienstleister kommt automatisch aus Shopify; fester Standard oder Auswahl pro Sendung ist möglich",
+     "PayPal bestätigt jede Zahlung, bevor etwas geschrieben wird; schon vorhandene Tracker werden übersprungen",
+     "Demo-Modus mit Beispieldaten und ohne Netzwerkzugriff, zum gefahrlosen Ausprobieren",
+     "Schreibzugriffe erst nach deiner Bestätigung des Plans, jeder wird bei PayPal zurückgelesen"
+    ],
+    "guide": {
+     "id": "api-keys",
+     "title": "PayPal- und Shopify-API-Schlüssel selbst erstellen",
+     "intro": "Der Live-Modus braucht zwei Zugangsdaten, die du einmalig selbst anlegst. Der Demo-Modus braucht keine. Beide bleiben auf deinem Gerät. Probiere zuerst PayPals Sandbox aus und wechsle dann auf Live.",
+     "blocks": [
+      {
+       "h": "PayPal: REST-App (Client-ID und Secret)",
+       "steps": [
+        "Melde dich auf developer.paypal.com/dashboard mit deinem normalen PayPal-Konto an.",
+        "Wähle oben Sandbox zum Testen oder Live für echte Daten.",
+        "Öffne Apps & Credentials und klicke auf Create App. Vergib einen Namen wie „SYNTH Tracking Sync“ und wähle den App-Typ Merchant.",
+        "Kopiere die Client-ID und das Secret. Das sind die beiden PayPal-Werte für den Einrichtungsassistenten. Transaction Search wird nicht gebraucht."
+       ]
+      },
+      {
+       "h": "Shopify: neue App aus dem Dev Dashboard (Client-ID und Secret)",
+       "steps": [
+        "Öffne dev.shopify.com/dashboard und melde dich mit dem Konto der Shopify-Organisation an, der dein Shop gehört.",
+        "Klicke auf Apps, Create app und vergib einen Namen wie „SYNTH Tracking Sync“.",
+        "Füge unter Access den Bereich read_orders hinzu (read_all_orders nur, wenn du Bestellungen älter als 60 Tage brauchst) und veröffentliche die App-Version.",
+        "Installiere die App in deinem Shop und bestätige die Berechtigungen.",
+        "Öffne die Einstellungen der App und kopiere die Client-ID und das Client-Secret.",
+        "Wähle im Assistenten die Option für die neue App und trage Shop-Domain (deinshop.myshopify.com), Client-ID und Client-Secret ein. Das Werkzeug tauscht sie selbst gegen ein kurzlebiges Token.",
+        "Wichtig: Diese Anmeldung funktioniert nur, wenn App und Shop zur selben Shopify-Organisation gehören. Die Fehlermeldung shop_not_permitted bedeutet, dass sie es nicht tun."
+       ]
+      },
+      {
+       "h": "Shopify: alte Custom App (nur wenn du schon eine hast)",
+       "steps": [
+        "Custom Apps lassen sich im Shop-Admin nicht mehr neu anlegen. Hast du schon eine, funktioniert ihr Admin-API-Zugriffstoken (beginnt mit shpat_) weiter.",
+        "Wähle im Assistenten die Option für die alte App und trage Shop-Domain und Token ein. Der Bereich ist read_orders."
+       ]
+      },
+      {
+       "h": "Versanddienstleister und Verbindungsprüfung",
+       "steps": [
+        "Versanddienstleister trägst du nicht ein. Sie kommen aus Shopify (DHL, DPD, GLS, UPS, Colissimo und weitere). Du kannst auf einen festen Dienstleister umstellen oder eine einzelne Sendung im Plan ändern.",
+        "Wähle im Einrichtungsassistenten Live, fülle beide Blöcke aus und drücke jeweils auf Verbindung testen. Grün heißt: es funktioniert.",
+        "Erstelle zuerst den Plan. Er ist ein Probelauf und zeigt, was übertragen würde und warum etwas übersprungen wird.",
+        "Erst wenn du den Plan geprüft hast, setze den Haken bei der Bestätigung und übertrage."
+       ]
+      }
+     ],
+     "note": "Das Client-Secret und die Tokens sind Passwörter. Sie liegen nur in der config.json auf deinem Gerät (Modus 0600) und dürfen nie eingecheckt oder weitergegeben werden. Ist eines abgeflossen, erneuere es im PayPal- oder Shopify-Dashboard. Das Werkzeug liest keine Kundendaten aus Shopify. Die PayPal-Referenz stammt aus dem Zahlungsbeleg von Shopify und ist nur ein Hinweis: PayPal muss sie bestätigen, bevor etwas geschrieben wird.",
+     "more": "Vollständige Anleitung im Repository"
+    }
+   }
+  },
+  {
+   "slug": "backup",
+   "repo": "synth-backup",
+   "published": true,
+   "port": 4910,
+   "category": "ops",
+   "status": "beta",
+   "icon": "💾",
+   "name": "SYNTH.BACKUP",
+   "en": {
+    "tagline": "Back up, verify, restore — without data loss.",
+    "title": "SYNTH.BACKUP – backup and restore center for Termux",
+    "desc": "Free open-source backup and restore center for Termux on Android: tar.gz backups with SHA-256 manifest, retention, restore into a separate folder, optional additive copy to your own cloud.",
+    "summary": "SYNTH.BACKUP backs up selected folders into local tar.gz archives with a SHA-256 manifest and keeps as many generations as you set. Restore always goes into a new, separate directory, so your source files are never overwritten.",
+    "features": [
+     "Local tar.gz backups with SHA-256 manifest and retention",
+     "Integrity check before every restore",
+     "Restore only into a new directory, never over the originals",
+     "No delete synchronization; an optional remote copy is additive (rclone copy, not sync)",
+     "Runs on its own or inside SYNTH.CONTROL"
+    ]
+   },
+   "de": {
+    "tagline": "Sichern, prüfen, wiederherstellen – ohne Datenverlust.",
+    "title": "SYNTH.BACKUP – Backup- und Wiederherstellungs-Center für Termux",
+    "desc": "Kostenloses Open-Source-Backup-Center für Termux auf Android: tar.gz-Sicherungen mit SHA-256-Manifest, Aufbewahrung, Wiederherstellung in einen getrennten Ordner, optional additive Kopie in die eigene Cloud.",
+    "summary": "SYNTH.BACKUP sichert ausgewählte Ordner in lokale tar.gz-Archive mit SHA-256-Manifest und behält so viele Generationen, wie du einstellst. Die Wiederherstellung geht immer in ein neues, getrenntes Verzeichnis, deine Quelldateien werden nie überschrieben.",
+    "features": [
+     "Lokale tar.gz-Sicherungen mit SHA-256-Manifest und Aufbewahrung",
+     "Integritätsprüfung vor jeder Wiederherstellung",
+     "Wiederherstellung nur in ein neues Verzeichnis, nie über die Originale",
+     "Keine Löschsynchronisation; eine optionale Fernkopie ist additiv (rclone copy, nicht sync)",
+     "Läuft allein oder in SYNTH.CONTROL"
+    ]
+   }
+  },
+  {
+   "slug": "health",
+   "repo": "synth-health",
+   "published": true,
+   "port": 4914,
+   "category": "ops",
+   "status": "beta",
+   "icon": "❤️‍🩹",
+   "name": "SYNTH.HEALTH",
+   "en": {
+    "tagline": "A watchdog over all services.",
+    "title": "SYNTH.HEALTH – service watchdog with Tasker alerts for Android",
+    "desc": "Free open-source watchdog for local services on Android and Termux: health checks with latency, history and an optional Tasker broadcast alert when something fails.",
+    "summary": "SYNTH.HEALTH checks a list of local health endpoints, shows OK or FAIL with latency and keeps a small history. The alert is off by default. When you enable it, a failed run fires an Android broadcast that a Tasker profile can turn into a notification or an announcement.",
+    "features": [
+     "Health checks with status and latency, configurable list of endpoints",
+     "Small run history",
+     "Optional alert through an Android broadcast for Tasker; off by default",
+     "The alert is a fixed argument list, no shell and no free-form command",
+     "Runs on its own or inside SYNTH.CONTROL"
+    ]
+   },
+   "de": {
+    "tagline": "Ein Wächter über alle Dienste.",
+    "title": "SYNTH.HEALTH – Dienst-Wächter mit Tasker-Alarm für Android",
+    "desc": "Kostenloser Open-Source-Wächter für lokale Dienste auf Android und Termux: Gesundheitschecks mit Latenz, Verlauf und optionalem Tasker-Broadcast-Alarm bei Ausfall.",
+    "summary": "SYNTH.HEALTH prüft eine Liste lokaler Health-Endpunkte, zeigt OK oder FAIL mit Latenz und führt einen kleinen Verlauf. Der Alarm ist standardmäßig aus. Schaltest du ihn ein, löst ein fehlgeschlagener Lauf einen Android-Broadcast aus, den ein Tasker-Profil in eine Benachrichtigung oder Ansage verwandeln kann.",
+    "features": [
+     "Gesundheitschecks mit Status und Latenz, frei konfigurierbare Endpunkte",
+     "Kleiner Lauf-Verlauf",
+     "Optionaler Alarm per Android-Broadcast für Tasker; standardmäßig aus",
+     "Der Alarm ist eine feste Argumentliste, keine Shell und kein freier Befehl",
+     "Läuft allein oder in SYNTH.CONTROL"
+    ]
+   }
+  },
+  {
+   "slug": "appbuilder",
+   "repo": "synth-appbuilder",
+   "published": true,
+   "port": 4912,
+   "category": "infrastructure",
+   "status": "beta",
+   "icon": "🧱",
+   "name": "SYNTH.APPBUILDER",
+   "en": {
+    "tagline": "Store URL in, signed Android APK out — local.",
+    "title": "SYNTH.APPBUILDER – turn a Shopify store URL into a signed Android APK",
+    "desc": "Open-source tool that turns a Shopify or https store URL into an installable, signed Android APK or AAB with a WebView wrapper, built locally on your device.",
+    "summary": "SYNTH.APPBUILDER wraps a store URL in a WebView app template and builds, signs, verifies and exports an installable APK or AAB, using a bundled Gradle setup on the device. Keystores stay local and are never part of a repository.",
+    "features": [
+     "WebView wrapper template for any https store",
+     "Bundled Gradle build, signing, verification and export",
+     "Runs locally; keystores never leave your device",
+     "Needs an Android toolchain on the device, see the requirements document in the repository"
+    ]
+   },
+   "de": {
+    "tagline": "Shop-URL rein, signierte Android-APK raus – lokal.",
+    "title": "SYNTH.APPBUILDER – aus einer Shopify-Shop-URL eine signierte Android-APK bauen",
+    "desc": "Open-Source-Werkzeug, das aus einer Shopify- oder https-Shop-URL eine installierbare, signierte Android-APK oder -AAB mit WebView-Hülle baut, lokal auf deinem Gerät.",
+    "summary": "SYNTH.APPBUILDER packt eine Shop-URL in eine WebView-App-Vorlage und baut, signiert, prüft und exportiert daraus eine installierbare APK oder AAB, mit einem mitgelieferten Gradle-Aufbau auf dem Gerät. Schlüsselspeicher bleiben lokal und liegen nie in einem Repository.",
+    "features": [
+     "WebView-Vorlage für jeden https-Shop",
+     "Mitgelieferter Gradle-Build, Signieren, Prüfen und Export",
+     "Läuft lokal; Schlüsselspeicher verlassen dein Gerät nicht",
+     "Braucht eine Android-Toolchain auf dem Gerät, siehe das Anforderungsdokument im Repository"
+    ]
+   }
+  },
+  {
+   "slug": "tasker-bridge",
+   "repo": "synth-tasker-bridge",
+   "published": true,
+   "port": 4913,
+   "category": "ops",
+   "status": "beta",
+   "icon": "🔗",
+   "name": "SYNTH.TASKER BRIDGE",
+   "en": {
+    "tagline": "Android & Tasker talk to the universe.",
+    "title": "SYNTH.TASKER BRIDGE – connect Tasker and Android intents to local services",
+    "desc": "Open-source bridge between Tasker, Android broadcasts and local Termux services: allowlisted broadcasts, a Tasker import folder and boot hooks.",
+    "summary": "SYNTH.TASKER BRIDGE connects Tasker and Android intents with the SYNTH services. Services can send allowlisted broadcasts that Tasker reacts to, and the bridge manages the folder that Tasker imports profiles from.",
+    "features": [
+     "Broadcasts only for actions on an allowlist (default prefix de.synth.claude.)",
+     "Import folder for ready-made Tasker profiles and tasks",
+     "Boot hooks",
+     "Runs on its own or inside SYNTH.CONTROL"
+    ]
+   },
+   "de": {
+    "tagline": "Android & Tasker sprechen mit dem Universum.",
+    "title": "SYNTH.TASKER BRIDGE – Tasker und Android-Intents mit lokalen Diensten verbinden",
+    "desc": "Open-Source-Brücke zwischen Tasker, Android-Broadcasts und lokalen Termux-Diensten: Broadcasts nur aus einer Erlaubnisliste, Tasker-Importordner und Boot-Hooks.",
+    "summary": "SYNTH.TASKER BRIDGE verbindet Tasker und Android-Intents mit den SYNTH-Diensten. Dienste können Broadcasts aus einer Erlaubnisliste senden, auf die Tasker reagiert, und die Brücke verwaltet den Ordner, aus dem Tasker Profile importiert.",
+    "features": [
+     "Broadcasts nur für Aktionen auf einer Erlaubnisliste (Standardpräfix de.synth.claude.)",
+     "Importordner für fertige Tasker-Profile und -Aufgaben",
+     "Boot-Hooks",
+     "Läuft allein oder in SYNTH.CONTROL"
+    ]
+   }
+  },
+  {
+   "slug": "tasker-gen",
+   "repo": "synth-tasker-gen",
+   "published": true,
+   "port": 4921,
+   "category": "ai",
+   "status": "beta",
+   "icon": "🧩",
+   "name": "SYNTH.TASKER GEN",
+   "en": {
+    "tagline": "Turn plain language into importable Tasker tasks.",
+    "title": "SYNTH.TASKER GEN – generate Tasker tasks from plain language with Gemini CLI",
+    "desc": "Open-source tool that uses your own Gemini CLI (read-only) to generate Tasker tasks from a description, lets you review them and saves a .tsk.xml into the Tasker import folder.",
+    "summary": "Describe what Tasker should do. SYNTH.TASKER GEN asks your own Gemini CLI in read-only mode to draft the task, shows you the result for review and, after you confirm, saves a .tsk.xml file into the Tasker import folder. It stores no API keys.",
+    "features": [
+     "Plain-language description to Tasker task",
+     "Uses your own Gemini CLI in read-only mode; stores no keys",
+     "Review first, save only after confirmation",
+     "Requires Gemini CLI and Tasker"
+    ]
+   },
+   "de": {
+    "tagline": "Aus normaler Sprache importierbare Tasker-Aufgaben machen.",
+    "title": "SYNTH.TASKER GEN – Tasker-Aufgaben aus normaler Sprache mit Gemini CLI erzeugen",
+    "desc": "Open-Source-Werkzeug, das mit deiner eigenen Gemini CLI (nur lesend) aus einer Beschreibung Tasker-Aufgaben erzeugt, dich prüfen lässt und eine .tsk.xml in den Tasker-Importordner speichert.",
+    "summary": "Beschreibe, was Tasker tun soll. SYNTH.TASKER GEN lässt deine eigene Gemini CLI im Nur-Lese-Modus die Aufgabe entwerfen, zeigt dir das Ergebnis zur Prüfung und speichert nach deiner Bestätigung eine .tsk.xml in den Tasker-Importordner. Es speichert keine API-Schlüssel.",
+    "features": [
+     "Beschreibung in normaler Sprache wird zur Tasker-Aufgabe",
+     "Nutzt deine eigene Gemini CLI im Nur-Lese-Modus; speichert keine Schlüssel",
+     "Erst prüfen, speichern nur nach Bestätigung",
+     "Braucht Gemini CLI und Tasker"
+    ]
+   }
+  },
+  {
+   "slug": "gemini-gateway",
+   "repo": "synth-gemini-gateway",
+   "published": true,
+   "port": 4911,
+   "category": "ai",
+   "status": "beta",
+   "icon": "✨",
+   "name": "SYNTH.GEMINI GATEWAY",
+   "en": {
+    "tagline": "A safe gateway to the Gemini CLI.",
+    "title": "SYNTH.GEMINI GATEWAY – job queue and safe gateway for the Gemini CLI",
+    "desc": "Open-source job queue in front of your locally installed Gemini CLI: read-only plan mode, rate-limit cooldown, token protection and no stored keys.",
+    "summary": "SYNTH.GEMINI GATEWAY puts a job queue in front of the Gemini CLI installed on your device, so other tools can use it safely. It runs the CLI in read-only plan mode, backs off after a 429 rate limit, and protects the API with a token. It stores no keys.",
+    "features": [
+     "Job queue in front of the local Gemini CLI",
+     "Read-only plan mode",
+     "Cooldown after 429 rate limits",
+     "Token-protected, loopback only, stores no keys"
+    ]
+   },
+   "de": {
+    "tagline": "Ein sicheres Tor zur Gemini CLI.",
+    "title": "SYNTH.GEMINI GATEWAY – Warteschlange und sicheres Gateway für die Gemini CLI",
+    "desc": "Open-Source-Warteschlange vor deiner lokal installierten Gemini CLI: Nur-Lese-Planmodus, Abkühlzeit bei Ratenlimit, Tokenschutz und keine gespeicherten Schlüssel.",
+    "summary": "SYNTH.GEMINI GATEWAY stellt eine Warteschlange vor die Gemini CLI auf deinem Gerät, damit andere Werkzeuge sie sicher nutzen können. Es startet die CLI im Nur-Lese-Planmodus, wartet nach einem 429-Ratenlimit ab und schützt die Schnittstelle mit einem Token. Es speichert keine Schlüssel.",
+    "features": [
+     "Warteschlange vor der lokalen Gemini CLI",
+     "Nur-Lese-Planmodus",
+     "Abkühlzeit nach 429-Ratenlimits",
+     "Tokengeschützt, nur Loopback, speichert keine Schlüssel"
+    ]
+   }
+  },
+  {
+   "slug": "claude-bridge",
+   "repo": "synth-claude-bridge",
+   "published": true,
+   "port": 4922,
+   "category": "ops",
+   "status": "beta",
+   "icon": "🤖",
+   "name": "SYNTH.CLAUDE BRIDGE",
+   "en": {
+    "tagline": "Wire Tasker to Claude Code, both ways.",
+    "title": "SYNTH.CLAUDE BRIDGE – two-way Tasker and Claude Code link for Android",
+    "desc": "Open-source link between Tasker and Claude Code on Android: allowlisted broadcasts to the phone, an inbox folder from the phone, and ready-to-import Tasker profiles.",
+    "summary": "SYNTH.CLAUDE BRIDGE connects Tasker and Claude Code in both directions. Claude Code reaches the phone through allowlisted Android broadcasts. The phone reaches Claude Code through an inbox folder whose content is never run automatically. Ready-to-import Tasker profiles are included.",
+    "features": [
+     "Claude Code to phone: allowlisted am broadcast, argument list only",
+     "Phone to Claude Code: inbox folder, never auto-run",
+     "Ready-to-import Tasker profiles",
+     "Requires Termux, Claude Code and Tasker"
+    ]
+   },
+   "de": {
+    "tagline": "Tasker und Claude Code verbinden, in beide Richtungen.",
+    "title": "SYNTH.CLAUDE BRIDGE – Tasker und Claude Code auf Android in beide Richtungen verbinden",
+    "desc": "Open-Source-Verbindung zwischen Tasker und Claude Code auf Android: Broadcasts aus einer Erlaubnisliste zum Handy, ein Eingangsordner vom Handy und importierbare Tasker-Profile.",
+    "summary": "SYNTH.CLAUDE BRIDGE verbindet Tasker und Claude Code in beide Richtungen. Claude Code erreicht das Handy über Android-Broadcasts aus einer Erlaubnisliste. Das Handy erreicht Claude Code über einen Eingangsordner, dessen Inhalt nie automatisch ausgeführt wird. Importierbare Tasker-Profile sind dabei.",
+    "features": [
+     "Claude Code zum Handy: am broadcast aus einer Erlaubnisliste, nur als Argumentliste",
+     "Handy zu Claude Code: Eingangsordner, nie automatisch ausgeführt",
+     "Importierbare Tasker-Profile",
+     "Braucht Termux, Claude Code und Tasker"
+    ]
+   }
+  },
+  {
+   "slug": "m5-flasher",
+   "repo": "synth-m5-flasher",
+   "published": true,
+   "port": 37860,
+   "category": "hardware",
+   "status": "beta",
+   "icon": "⚡",
+   "name": "SYNTH.M5 FLASHER",
+   "en": {
+    "tagline": "Read, back up and flash M5Stack ESP32-S3 devices from your phone.",
+    "title": "SYNTH.M5 FLASHER – back up and flash M5Stack ESP32-S3 devices over WebUSB",
+    "desc": "Open-source browser flasher for M5Stack ESP32-S3 devices (StickS3, AtomS3R-CAM): read and back up the flash with MD5 checks, write images with a backup lock. Works on Android with WebUSB.",
+    "summary": "SYNTH.M5 FLASHER reads, backs up and writes the flash of M5Stack ESP32-S3 devices straight from a phone browser over USB, and includes a Termux bridge for esptool.",
+    "features": [
+     "Reads the flash in checked halves (chip-side MD5)",
+     "Writing is locked until a backup exists, with two typed confirmations",
+     "WebUSB on Android; Termux bridge for esptool"
+    ]
+   },
+   "de": {
+    "tagline": "M5Stack-ESP32-S3-Geräte vom Handy aus lesen, sichern und flashen.",
+    "title": "SYNTH.M5 FLASHER – M5Stack-ESP32-S3-Geräte per WebUSB sichern und flashen",
+    "desc": "Open-Source-Browser-Flasher für M5Stack-ESP32-S3-Geräte (StickS3, AtomS3R-CAM): Flash mit MD5-Prüfung lesen und sichern, Abbilder mit Sicherungssperre schreiben. Läuft auf Android per WebUSB.",
+    "summary": "SYNTH.M5 FLASHER liest, sichert und beschreibt den Flash von M5Stack-ESP32-S3-Geräten direkt im Handy-Browser über USB und bringt eine Termux-Brücke für esptool mit.",
+    "features": [
+     "Liest den Flash in geprüften Hälften (MD5 im Chip)",
+     "Schreiben ist gesperrt, bis eine Sicherung existiert, mit zwei getippten Bestätigungen",
+     "WebUSB auf Android; Termux-Brücke für esptool"
+    ]
+   }
+  },
+  {
+   "slug": "m5-hub",
+   "repo": "synth-m5-hub",
+   "published": true,
+   "port": 37855,
+   "category": "hardware",
+   "status": "beta",
+   "icon": "📡",
+   "name": "SYNTH.M5 HUB",
+   "en": {
+    "tagline": "A local hub for M5Stack sticks and cameras on your phone's hotspot.",
+    "title": "SYNTH.M5 HUB – local hub for M5Stack StickS3 and AtomS3R cameras",
+    "desc": "Open-source local hub for M5Stack StickS3 and AtomS3R-CAM on Android: finds the stick, connects devices to your phone's hotspot over a private encrypted link, shows the camera live without a cloud.",
+    "summary": "SYNTH.M5 HUB runs on your phone under Termux. It connects M5Stack nodes to the phone's own hotspot over a private TLS-PSK link, finds and manages a StickS3 with M5Launcher, and shows the camera live view locally, without any cloud.",
+    "features": [
+     "Private TLS-PSK link to each node, one key per device",
+     "Finds the StickS3 on the hotspot and connects automatically",
+     "Camera live view without cloud or memory card",
+     "Password-protected web UI on loopback"
+    ]
+   },
+   "de": {
+    "tagline": "Ein lokaler Hub für M5Stack-Sticks und -Kameras im Hotspot deines Handys.",
+    "title": "SYNTH.M5 HUB – lokaler Hub für M5Stack StickS3 und AtomS3R-Kameras",
+    "desc": "Open-Source-Hub für M5Stack StickS3 und AtomS3R-CAM auf Android: findet den Stick, verbindet Geräte über eine private verschlüsselte Verbindung mit dem Hotspot deines Handys, zeigt die Kamera live ohne Cloud.",
+    "summary": "SYNTH.M5 HUB läuft auf deinem Handy unter Termux. Er verbindet M5Stack-Knoten über eine private TLS-PSK-Verbindung mit dem eigenen Hotspot des Handys, findet und verwaltet einen StickS3 mit M5Launcher und zeigt das Kamerabild lokal, ganz ohne Cloud.",
+    "features": [
+     "Private TLS-PSK-Verbindung zu jedem Knoten, ein Schlüssel pro Gerät",
+     "Findet den StickS3 im Hotspot und verbindet automatisch",
+     "Kamerabild ohne Cloud und ohne Speicherkarte",
+     "Passwortgeschützte Weboberfläche nur auf Loopback"
+    ]
+   }
+  }
+ ]
 }
