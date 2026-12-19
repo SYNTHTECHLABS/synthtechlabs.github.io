@@ -19,10 +19,13 @@ const L = lang => D.ui[lang];
 
 function head(lang, p, title, desc, ld, ogType = 'website') {
   const alt = lang === 'en' ? 'de' : 'en';
+  const verification = lang === 'en' && p === '/'
+    ? '\n<meta name="google-site-verification" content="nXd4N_Zv0xzw0vEX6DnpRzRHtjSiBCZ8dpKs3fpPTRw" />'
+    : '';
   return `<!doctype html>
 <html lang="${L(lang).htmlLang}" data-theme="night">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8">${verification}
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
