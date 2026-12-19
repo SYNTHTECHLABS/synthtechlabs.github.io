@@ -492,6 +492,13 @@
      "h": 685,
      "en": "After the transfer: 3 of 3 tracking numbers written to PayPal",
      "de": "Nach der Übertragung: 3 von 3 Sendungsnummern in PayPal geschrieben"
+    },
+    {
+     "file": "08-auto-sync.png",
+     "w": 800,
+     "h": 331,
+     "en": "Auto-sync: mode, interval, explicit acknowledgement for automatic transfer, next run and run log",
+     "de": "Auto-Sync: Modus, Intervall, ausdrückliche Zustimmung für die automatische Übertragung, nächster Lauf und Protokoll"
     }
    ]
   },
