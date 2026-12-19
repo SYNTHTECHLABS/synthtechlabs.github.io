@@ -1,3 +1,5 @@
+<p align="left"><a href="https://synthtechlabs.github.io/"><img src="assets/img/logo-192.png" width="84" alt="SYNTH Tech Labs"></a></p>
+
 # synthtechlabs.github.io
 
 Source of the SYNTH.UNIVERSE project site (https://synthtechlabs.github.io/), English and German.

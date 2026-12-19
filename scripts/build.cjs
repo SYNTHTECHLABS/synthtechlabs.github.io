@@ -199,6 +199,8 @@ ${header(lang, pp, false)}<main id="main">
   <div class="cta">${p.published ? `<a class="btn primary" href="${D.org}/${p.repo}" rel="noopener">${esc(u.page.sourceCode)} ↗</a>` : `<span class="note">${esc(u.page.notPublished)}</span>`}</div>
   <h2>${esc(u.page.highlights)}</h2>
   <ul class="ticks">${t.features.map(f => `<li>${esc(f)}</li>`).join('')}</ul>
+  ${p.shots ? `<h2>${esc(u.page.screenshots)}</h2>
+  <div class="shots">${p.shots.map(s => `<figure><img src="/assets/img/${p.slug}/${s.file}" width="${s.w}" height="${s.h}" loading="lazy" alt="${esc(s[lang])}"><figcaption>${esc(s[lang])}</figcaption></figure>`).join('')}</div>` : ''}
   ${p.published ? `<h2>${esc(u.page.install)}</h2>
   ${p.core ? '' : `<h3>${esc(u.page.viaControl)}</h3><p>${esc(fill(u.page.viaControlText, { name: p.name, port: p.port }))}</p>`}
   <h3>${esc(u.page.standalone)}</h3>

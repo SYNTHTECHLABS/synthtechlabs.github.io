@@ -149,7 +149,8 @@
     "notPublished": "This tool is being prepared for release. The repository will be linked here as soon as it is public.",
     "sourceCode": "Source code on GitHub",
     "notFoundTitle": "Page not found",
-    "notFoundText": "This page does not exist. Go back to the start page."
+    "notFoundText": "This page does not exist. Go back to the start page.",
+    "screenshots": "Screenshots"
    }
   },
   "de": {
@@ -266,7 +267,8 @@
     "notPublished": "Dieses Werkzeug wird für die Veröffentlichung vorbereitet. Sobald das Repository öffentlich ist, wird es hier verlinkt.",
     "sourceCode": "Quellcode auf GitHub",
     "notFoundTitle": "Seite nicht gefunden",
-    "notFoundText": "Diese Seite gibt es nicht. Zurück zur Startseite."
+    "notFoundText": "Diese Seite gibt es nicht. Zurück zur Startseite.",
+    "screenshots": "Screenshots"
    }
   }
  },
@@ -438,7 +440,37 @@
      "note": "Das Client-Secret und die Tokens sind Passwörter. Sie liegen nur in der config.json auf deinem Gerät (Modus 0600) und dürfen nie eingecheckt oder weitergegeben werden. Ist eines abgeflossen, erneuere es im PayPal- oder Shopify-Dashboard. Das Werkzeug liest keine Kundendaten aus Shopify. Die PayPal-Referenz stammt aus dem Zahlungsbeleg von Shopify und ist nur ein Hinweis: PayPal muss sie bestätigen, bevor etwas geschrieben wird.",
      "more": "Vollständige Anleitung im Repository"
     }
-   }
+   },
+   "shots": [
+    {
+     "file": "01-start.png",
+     "w": 800,
+     "h": 280,
+     "en": "Setup wizard, step 1: choose demo or live mode",
+     "de": "Einrichtungsassistent, Schritt 1: Demo- oder Live-Modus wählen"
+    },
+    {
+     "file": "02-paypal.png",
+     "w": 800,
+     "h": 526,
+     "en": "Setup wizard: connect PayPal and test the connection",
+     "de": "Einrichtungsassistent: PayPal verbinden und Verbindung testen"
+    },
+    {
+     "file": "03-shopify.png",
+     "w": 800,
+     "h": 590,
+     "en": "Setup wizard: connect Shopify with a Dev Dashboard app (Client ID and secret)",
+     "de": "Einrichtungsassistent: Shopify mit einer Dev-Dashboard-App verbinden (Client-ID und Secret)"
+    },
+    {
+     "file": "04-carrier.png",
+     "w": 800,
+     "h": 470,
+     "en": "Setup wizard: carrier taken automatically from Shopify, or one fixed carrier",
+     "de": "Einrichtungsassistent: Versanddienstleister automatisch aus Shopify oder fest"
+    }
+   ]
   },
   {
    "slug": "backup",
