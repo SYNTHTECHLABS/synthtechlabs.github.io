@@ -332,6 +332,7 @@
      "Carrier is taken from Shopify automatically; fixed default or a choice per shipment is possible",
      "PayPal confirms every payment before anything is written; trackers that already exist are skipped",
      "Demo mode with sample data and no network access, to try it safely",
+     "Optional auto-sync: check regularly (preview only) or transfer automatically — after an explicit opt-in, and it pauses itself after the first problem",
      "Write actions only after you confirm the preview, each one read back from PayPal"
     ],
     "guide": {
@@ -392,6 +393,7 @@
      "Der Versanddienstleister kommt automatisch aus Shopify; fester Standard oder Auswahl pro Sendung ist möglich",
      "PayPal bestätigt jede Zahlung, bevor etwas geschrieben wird; schon vorhandene Tracker werden übersprungen",
      "Demo-Modus mit Beispieldaten und ohne Netzwerkzugriff, zum gefahrlosen Ausprobieren",
+     "Optionaler Auto-Sync: regelmäßig prüfen (nur Vorschau) oder automatisch übertragen — nur nach ausdrücklicher Zustimmung, und er pausiert sich nach dem ersten Problem selbst",
      "Schreibzugriffe erst nach deiner Bestätigung der Vorschau, jeder wird bei PayPal zurückgelesen"
     ],
     "guide": {
