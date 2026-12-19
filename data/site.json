@@ -332,7 +332,7 @@
      "Carrier is taken from Shopify automatically; fixed default or a choice per shipment is possible",
      "PayPal confirms every payment before anything is written; trackers that already exist are skipped",
      "Demo mode with sample data and no network access, to try it safely",
-     "Write actions only after you confirm the plan, each one read back from PayPal"
+     "Write actions only after you confirm the preview, each one read back from PayPal"
     ],
     "guide": {
      "id": "api-keys",
@@ -370,10 +370,10 @@
       {
        "h": "Carriers and connection check",
        "steps": [
-        "You do not enter carriers. They are taken from Shopify (DHL, DPD, GLS, UPS, Colissimo and more). You can switch to one fixed carrier or change a single shipment in the plan.",
+        "You do not enter carriers. They are taken from Shopify (DHL, DPD, GLS, UPS, Colissimo and more). You can switch to one fixed carrier or change a single shipment in the preview.",
         "In the setup wizard choose Live, fill in both blocks and press Test connection for each. Green means it works.",
-        "Create the plan first. It is a dry run that shows what would be transferred and why anything is skipped.",
-        "Only after you have reviewed the plan, tick the confirmation and transfer."
+        "Create the preview first. It is a dry run that shows what would be transferred and why anything is skipped.",
+        "Only after you have reviewed the preview, tick the confirmation and transfer."
        ]
       }
      ],
@@ -392,7 +392,7 @@
      "Der Versanddienstleister kommt automatisch aus Shopify; fester Standard oder Auswahl pro Sendung ist möglich",
      "PayPal bestätigt jede Zahlung, bevor etwas geschrieben wird; schon vorhandene Tracker werden übersprungen",
      "Demo-Modus mit Beispieldaten und ohne Netzwerkzugriff, zum gefahrlosen Ausprobieren",
-     "Schreibzugriffe erst nach deiner Bestätigung des Plans, jeder wird bei PayPal zurückgelesen"
+     "Schreibzugriffe erst nach deiner Bestätigung der Vorschau, jeder wird bei PayPal zurückgelesen"
     ],
     "guide": {
      "id": "api-keys",
@@ -430,10 +430,10 @@
       {
        "h": "Versanddienstleister und Verbindungsprüfung",
        "steps": [
-        "Versanddienstleister trägst du nicht ein. Sie kommen aus Shopify (DHL, DPD, GLS, UPS, Colissimo und weitere). Du kannst auf einen festen Dienstleister umstellen oder eine einzelne Sendung im Plan ändern.",
+        "Versanddienstleister trägst du nicht ein. Sie kommen aus Shopify (DHL, DPD, GLS, UPS, Colissimo und weitere). Du kannst auf einen festen Dienstleister umstellen oder eine einzelne Sendung in der Vorschau ändern.",
         "Wähle im Einrichtungsassistenten Live, fülle beide Blöcke aus und drücke jeweils auf Verbindung testen. Grün heißt: es funktioniert.",
-        "Erstelle zuerst den Plan. Er ist ein Probelauf und zeigt, was übertragen würde und warum etwas übersprungen wird.",
-        "Erst wenn du den Plan geprüft hast, setze den Haken bei der Bestätigung und übertrage."
+        "Erstelle zuerst die Vorschau. Sie ist ein Probelauf und zeigt, was übertragen würde und warum etwas übersprungen wird.",
+        "Erst wenn du die Vorschau geprüft hast, setze den Haken bei der Bestätigung und übertrage."
        ]
       }
      ],
