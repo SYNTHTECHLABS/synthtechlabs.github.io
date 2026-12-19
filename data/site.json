@@ -469,6 +469,27 @@
      "h": 470,
      "en": "Setup wizard: carrier taken automatically from Shopify, or one fixed carrier",
      "de": "Einrichtungsassistent: Versanddienstleister automatisch aus Shopify oder fest"
+    },
+    {
+     "file": "05-preview.png",
+     "w": 600,
+     "h": 1108,
+     "en": "Dashboard: preview (dry run) with three shipments ready and five skipped, each with the reason",
+     "de": "Dashboard: Vorschau (Probelauf) mit drei bereiten und fünf übersprungenen Sendungen, jeweils mit Grund"
+    },
+    {
+     "file": "06-confirm.png",
+     "w": 800,
+     "h": 592,
+     "en": "Review the preview, tick the confirmation, adjust a carrier if needed, then transfer",
+     "de": "Vorschau prüfen, Bestätigung anhaken, bei Bedarf Versanddienstleister ändern, dann übertragen"
+    },
+    {
+     "file": "07-transferred.png",
+     "w": 800,
+     "h": 685,
+     "en": "After the transfer: 3 of 3 tracking numbers written to PayPal",
+     "de": "Nach der Übertragung: 3 von 3 Sendungsnummern in PayPal geschrieben"
     }
    ]
   },
