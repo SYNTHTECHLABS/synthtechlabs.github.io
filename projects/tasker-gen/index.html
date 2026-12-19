@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en" data-theme="night">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SYNTH.TASKER GEN – generate Tasker tasks from plain language with Gemini CLI</title>
+<meta name="description" content="Open-source tool that uses your own Gemini CLI (read-only) to generate Tasker tasks from a description, lets you review them and saves a .tsk.xml into the Tasker import folder.">
+<meta name="theme-color" content="#03060d">
+<meta name="author" content="Salih Kurtlar">
+<link rel="canonical" href="https://synthtechlabs.github.io/projects/tasker-gen/">
+<link rel="alternate" hreflang="en" href="https://synthtechlabs.github.io/projects/tasker-gen/">
+<link rel="alternate" hreflang="de" href="https://synthtechlabs.github.io/de/projects/tasker-gen/">
+<link rel="alternate" hreflang="x-default" href="https://synthtechlabs.github.io/projects/tasker-gen/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SYNTH.UNIVERSE">
+<meta property="og:title" content="SYNTH.TASKER GEN – generate Tasker tasks from plain language with Gemini CLI">
+<meta property="og:description" content="Open-source tool that uses your own Gemini CLI (read-only) to generate Tasker tasks from a description, lets you review them and saves a .tsk.xml into the Tasker import folder.">
+<meta property="og:url" content="https://synthtechlabs.github.io/projects/tasker-gen/">
+<meta property="og:image" content="https://synthtechlabs.github.io/assets/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="64x64" href="/assets/img/favicon-64.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/chakra-petch-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/ibm-plex-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://synthtechlabs.github.io/#org","name":"SYNTH Tech Labs","url":"https://synthtechlabs.com","logo":"https://synthtechlabs.github.io/assets/img/logo-192.png","sameAs":["https://github.com/SYNTHTECHLABS","https://synthtechlabs.com"],"founder":{"@type":"Person","name":"Salih Kurtlar","jobTitle":"Software Architect","url":"https://synthtechlabs.com"}},{"@type":"SoftwareApplication","name":"SYNTH.TASKER GEN","description":"Open-source tool that uses your own Gemini CLI (read-only) to generate Tasker tasks from a description, lets you review them and saves a .tsk.xml into the Tasker import folder.","url":"https://synthtechlabs.github.io/projects/tasker-gen/","inLanguage":"en","applicationCategory":"DeveloperApplication","operatingSystem":"Android (Termux)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"license":"https://www.apache.org/licenses/LICENSE-2.0","author":{"@id":"https://synthtechlabs.github.io/#org"},"publisher":{"@id":"https://synthtechlabs.github.io/#org"},"codeRepository":"https://github.com/SYNTHTECHLABS/synth-tasker-gen","downloadUrl":"https://github.com/SYNTHTECHLABS/synth-tasker-gen"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SYNTH.UNIVERSE","item":"https://synthtechlabs.github.io/"},{"@type":"ListItem","position":2,"name":"SYNTH.TASKER GEN","item":"https://synthtechlabs.github.io/projects/tasker-gen/"}]}]}</script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="brand" href="/" aria-label="SYNTH Tech Labs"><img src="/assets/img/logo-192.png" width="36" height="36" alt=""><span>SYNTH<b>.UNIVERSE</b></span></a>
+  <nav aria-label="Main">
+    <a href="/#universe">Universe</a><a href="/#projects">Projects</a><a href="/#architect">The Architect</a><a href="/#start">Get started</a>
+    <a class="gh" href="https://github.com/SYNTHTECHLABS" rel="noopener">GitHub</a>
+    <a class="lang" href="/de/projects/tasker-gen/" hreflang="de" lang="de">Deutsch</a>
+  </nav>
+</header>
+<main id="main">
+<article class="sec proj">
+  <p class="crumb"><a href="/#projects">← All tools</a></p>
+  <p class="kicker">AI &amp; Assistance · Beta</p>
+  <h1><span class="ico" aria-hidden="true">🧩</span> SYNTH.TASKER GEN</h1>
+  <p class="lead">Turn plain language into importable Tasker tasks.</p>
+  <p class="sub">Describe what Tasker should do. SYNTH.TASKER GEN asks your own Gemini CLI in read-only mode to draft the task, shows you the result for review and, after you confirm, saves a .tsk.xml file into the Tasker import folder. It stores no API keys.</p>
+  <div class="cta"><a class="btn primary" href="https://github.com/SYNTHTECHLABS/synth-tasker-gen" rel="noopener">Source code on GitHub ↗</a></div>
+  <h2>What it does</h2>
+  <ul class="ticks"><li>Plain-language description to Tasker task</li><li>Uses your own Gemini CLI in read-only mode; stores no keys</li><li>Review first, save only after confirmation</li><li>Requires Gemini CLI and Tasker</li></ul>
+  <h2>Install</h2>
+  <h3>Through the Control Center</h3><p>Open SYNTH.CONTROL, go to the Universe tab and tap Install on SYNTH.TASKER GEN. It starts on port 4921.</p>
+  <h3>Stand-alone</h3>
+  <div class="code"><pre><code>git clone https://github.com/SYNTHTECHLABS/synth-tasker-gen.git
+cd synth-tasker-gen
+bash install.sh</code></pre><button class="copy" type="button" data-copy="git clone https://github.com/SYNTHTECHLABS/synth-tasker-gen.git
+cd synth-tasker-gen
+bash install.sh" data-done="Copied">Copy</button></div>
+  <h3>Requirements</h3><p>Android with Termux and Node.js 18 or newer. No npm packages.</p>
+  <dl class="meta"><div><dt>License</dt><dd>Apache-2.0</dd></div><div><dt>Status</dt><dd>Beta</dd></div><div><dt>Port</dt><dd>4921</dd></div></dl>
+  <h2>Related tools</h2>
+  <div class="grid">
+<article class="card core" data-cat="control">
+  <div class="card-top"><span class="ico" aria-hidden="true">🛰️</span><span class="chip">Control &amp; Core</span><span class="badge beta">Beta</span></div>
+  <h3><a href="/projects/control/">SYNTH.CONTROL</a></h3>
+  <p>The control center — installs, starts and manages all tools.</p>
+  <div class="card-links"><a href="/projects/control/">Details →</a><a href="https://github.com/SYNTHTECHLABS/synth-control" rel="noopener">Repository ↗</a></div>
+</article>
+<article class="card" data-cat="ai">
+  <div class="card-top"><span class="ico" aria-hidden="true">✨</span><span class="chip">AI &amp; Assistance</span><span class="badge beta">Beta</span></div>
+  <h3><a href="/projects/gemini-gateway/">SYNTH.GEMINI GATEWAY</a></h3>
+  <p>A safe gateway to the Gemini CLI.</p>
+  <div class="card-links"><a href="/projects/gemini-gateway/">Details →</a><a href="https://github.com/SYNTHTECHLABS/synth-gemini-gateway" rel="noopener">Repository ↗</a></div>
+</article>
+  </div>
+</article>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <div><b>SYNTH Tech Labs · The Architect</b><p>All projects are open source under the Apache-2.0 license.<br>No cookies, no tracking, no external requests.</p></div>
+    <ul>
+      <li><a href="https://synthtechlabs.com">synthtechlabs.com</a></li>
+      <li><a href="https://github.com/SYNTHTECHLABS" rel="noopener">GitHub</a></li>
+      <li><a href="https://synthtechlabs.com/kontakt/" rel="noopener">Contact</a></li>
+      <li><a href="https://synthtechlabs.com/impressum/" rel="noopener">Legal notice</a></li>
+      <li><a href="https://synthtechlabs.com/datenschutz/" rel="noopener">Privacy</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="/js/site.js" defer></script>
+</body>
+</html>

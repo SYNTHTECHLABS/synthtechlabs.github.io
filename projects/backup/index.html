@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en" data-theme="night">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SYNTH.BACKUP – backup and restore center for Termux</title>
+<meta name="description" content="Free open-source backup and restore center for Termux on Android: tar.gz backups with SHA-256 manifest, retention, restore into a separate folder, optional additive copy to your own cloud.">
+<meta name="theme-color" content="#03060d">
+<meta name="author" content="Salih Kurtlar">
+<link rel="canonical" href="https://synthtechlabs.github.io/projects/backup/">
+<link rel="alternate" hreflang="en" href="https://synthtechlabs.github.io/projects/backup/">
+<link rel="alternate" hreflang="de" href="https://synthtechlabs.github.io/de/projects/backup/">
+<link rel="alternate" hreflang="x-default" href="https://synthtechlabs.github.io/projects/backup/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SYNTH.UNIVERSE">
+<meta property="og:title" content="SYNTH.BACKUP – backup and restore center for Termux">
+<meta property="og:description" content="Free open-source backup and restore center for Termux on Android: tar.gz backups with SHA-256 manifest, retention, restore into a separate folder, optional additive copy to your own cloud.">
+<meta property="og:url" content="https://synthtechlabs.github.io/projects/backup/">
+<meta property="og:image" content="https://synthtechlabs.github.io/assets/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="64x64" href="/assets/img/favicon-64.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/chakra-petch-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/ibm-plex-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://synthtechlabs.github.io/#org","name":"SYNTH Tech Labs","url":"https://synthtechlabs.com","logo":"https://synthtechlabs.github.io/assets/img/logo-192.png","sameAs":["https://github.com/SYNTHTECHLABS","https://synthtechlabs.com"],"founder":{"@type":"Person","name":"Salih Kurtlar","jobTitle":"Software Architect","url":"https://synthtechlabs.com"}},{"@type":"SoftwareApplication","name":"SYNTH.BACKUP","description":"Free open-source backup and restore center for Termux on Android: tar.gz backups with SHA-256 manifest, retention, restore into a separate folder, optional additive copy to your own cloud.","url":"https://synthtechlabs.github.io/projects/backup/","inLanguage":"en","applicationCategory":"DeveloperApplication","operatingSystem":"Android (Termux)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"license":"https://www.apache.org/licenses/LICENSE-2.0","author":{"@id":"https://synthtechlabs.github.io/#org"},"publisher":{"@id":"https://synthtechlabs.github.io/#org"},"codeRepository":"https://github.com/SYNTHTECHLABS/synth-backup","downloadUrl":"https://github.com/SYNTHTECHLABS/synth-backup"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SYNTH.UNIVERSE","item":"https://synthtechlabs.github.io/"},{"@type":"ListItem","position":2,"name":"SYNTH.BACKUP","item":"https://synthtechlabs.github.io/projects/backup/"}]}]}</script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="brand" href="/" aria-label="SYNTH Tech Labs"><img src="/assets/img/logo-192.png" width="36" height="36" alt=""><span>SYNTH<b>.UNIVERSE</b></span></a>
+  <nav aria-label="Main">
+    <a href="/#universe">Universe</a><a href="/#projects">Projects</a><a href="/#architect">The Architect</a><a href="/#start">Get started</a>
+    <a class="gh" href="https://github.com/SYNTHTECHLABS" rel="noopener">GitHub</a>
+    <a class="lang" href="/de/projects/backup/" hreflang="de" lang="de">Deutsch</a>
+  </nav>
+</header>
+<main id="main">
+<article class="sec proj">
+  <p class="crumb"><a href="/#projects">← All tools</a></p>
+  <p class="kicker">Operations &amp; Automation · Beta</p>
+  <h1><span class="ico" aria-hidden="true">💾</span> SYNTH.BACKUP</h1>
+  <p class="lead">Back up, verify, restore — without data loss.</p>
+  <p class="sub">SYNTH.BACKUP backs up selected folders into local tar.gz archives with a SHA-256 manifest and keeps as many generations as you set. Restore always goes into a new, separate directory, so your source files are never overwritten.</p>
+  <div class="cta"><a class="btn primary" href="https://github.com/SYNTHTECHLABS/synth-backup" rel="noopener">Source code on GitHub ↗</a></div>
+  <h2>What it does</h2>
+  <ul class="ticks"><li>Local tar.gz backups with SHA-256 manifest and retention</li><li>Integrity check before every restore</li><li>Restore only into a new directory, never over the originals</li><li>No delete synchronization; an optional remote copy is additive (rclone copy, not sync)</li><li>Runs on its own or inside SYNTH.CONTROL</li></ul>
+  <h2>Install</h2>
+  <h3>Through the Control Center</h3><p>Open SYNTH.CONTROL, go to the Universe tab and tap Install on SYNTH.BACKUP. It starts on port 4910.</p>
+  <h3>Stand-alone</h3>
+  <div class="code"><pre><code>git clone https://github.com/SYNTHTECHLABS/synth-backup.git
+cd synth-backup
+bash install.sh</code></pre><button class="copy" type="button" data-copy="git clone https://github.com/SYNTHTECHLABS/synth-backup.git
+cd synth-backup
+bash install.sh" data-done="Copied">Copy</button></div>
+  <h3>Requirements</h3><p>Android with Termux and Node.js 18 or newer. No npm packages.</p>
+  <dl class="meta"><div><dt>License</dt><dd>Apache-2.0</dd></div><div><dt>Status</dt><dd>Beta</dd></div><div><dt>Port</dt><dd>4910</dd></div></dl>
+  <h2>Related tools</h2>
+  <div class="grid">
+<article class="card core" data-cat="control">
+  <div class="card-top"><span class="ico" aria-hidden="true">🛰️</span><span class="chip">Control &amp; Core</span><span class="badge beta">Beta</span></div>
+  <h3><a href="/projects/control/">SYNTH.CONTROL</a></h3>
+  <p>The control center — installs, starts and manages all tools.</p>
+  <div class="card-links"><a href="/projects/control/">Details →</a><a href="https://github.com/SYNTHTECHLABS/synth-control" rel="noopener">Repository ↗</a></div>
+</article>
+<article class="card" data-cat="ops">
+  <div class="card-top"><span class="ico" aria-hidden="true">❤️‍🩹</span><span class="chip">Operations &amp; Automation</span><span class="badge beta">Beta</span></div>
+  <h3><a href="/projects/health/">SYNTH.HEALTH</a></h3>
+  <p>A watchdog over all services.</p>
+  <div class="card-links"><a href="/projects/health/">Details →</a><a href="https://github.com/SYNTHTECHLABS/synth-health" rel="noopener">Repository ↗</a></div>
+</article>
+<article class="card" data-cat="ops">
+  <div class="card-top"><span class="ico" aria-hidden="true">🔗</span><span class="chip">Operations &amp; Automation</span><span class="badge beta">Beta</span></div>
+  <h3><a href="/projects/tasker-bridge/">SYNTH.TASKER BRIDGE</a></h3>
+  <p>Android &amp; Tasker talk to the universe.</p>
+  <div class="card-links"><a href="/projects/tasker-bridge/">Details →</a><a href="https://github.com/SYNTHTECHLABS/synth-tasker-bridge" rel="noopener">Repository ↗</a></div>
+</article>
+<article class="card" data-cat="ops">
+  <div class="card-top"><span class="ico" aria-hidden="true">🤖</span><span class="chip">Operations &amp; Automation</span><span class="badge beta">Beta</span></div>
+  <h3><a href="/projects/claude-bridge/">SYNTH.CLAUDE BRIDGE</a></h3>
+  <p>Wire Tasker to Claude Code, both ways.</p>
+  <div class="card-links"><a href="/projects/claude-bridge/">Details →</a><a href="https://github.com/SYNTHTECHLABS/synth-claude-bridge" rel="noopener">Repository ↗</a></div>
+</article>
+  </div>
+</article>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <div><b>SYNTH Tech Labs · The Architect</b><p>All projects are open source under the Apache-2.0 license.<br>No cookies, no tracking, no external requests.</p></div>
+    <ul>
+      <li><a href="https://synthtechlabs.com">synthtechlabs.com</a></li>
+      <li><a href="https://github.com/SYNTHTECHLABS" rel="noopener">GitHub</a></li>
+      <li><a href="https://synthtechlabs.com/kontakt/" rel="noopener">Contact</a></li>
+      <li><a href="https://synthtechlabs.com/impressum/" rel="noopener">Legal notice</a></li>
+      <li><a href="https://synthtechlabs.com/datenschutz/" rel="noopener">Privacy</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="/js/site.js" defer></script>
+</body>
+</html>

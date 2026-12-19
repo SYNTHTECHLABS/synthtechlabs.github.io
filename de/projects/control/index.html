@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="de" data-theme="night">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SYNTH.CONTROL – Android-Control-Center für Termux-Dienste</title>
+<meta name="description" content="Kostenloses Open-Source-Control-Center für Android und Termux: lokale Dienste und die SYNTH-Werkzeuge in einem Web-Dashboard auf dem Handy installieren, starten, stoppen und überwachen.">
+<meta name="theme-color" content="#03060d">
+<meta name="author" content="Salih Kurtlar">
+<link rel="canonical" href="https://synthtechlabs.github.io/de/projects/control/">
+<link rel="alternate" hreflang="de" href="https://synthtechlabs.github.io/de/projects/control/">
+<link rel="alternate" hreflang="en" href="https://synthtechlabs.github.io/projects/control/">
+<link rel="alternate" hreflang="x-default" href="https://synthtechlabs.github.io/projects/control/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SYNTH.UNIVERSE">
+<meta property="og:title" content="SYNTH.CONTROL – Android-Control-Center für Termux-Dienste">
+<meta property="og:description" content="Kostenloses Open-Source-Control-Center für Android und Termux: lokale Dienste und die SYNTH-Werkzeuge in einem Web-Dashboard auf dem Handy installieren, starten, stoppen und überwachen.">
+<meta property="og:url" content="https://synthtechlabs.github.io/de/projects/control/">
+<meta property="og:image" content="https://synthtechlabs.github.io/assets/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="64x64" href="/assets/img/favicon-64.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/chakra-petch-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/ibm-plex-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://synthtechlabs.github.io/#org","name":"SYNTH Tech Labs","url":"https://synthtechlabs.com","logo":"https://synthtechlabs.github.io/assets/img/logo-192.png","sameAs":["https://github.com/SYNTHTECHLABS","https://synthtechlabs.com"],"founder":{"@type":"Person","name":"Salih Kurtlar","jobTitle":"Software Architect","url":"https://synthtechlabs.com"}},{"@type":"SoftwareApplication","name":"SYNTH.CONTROL","description":"Kostenloses Open-Source-Control-Center für Android und Termux: lokale Dienste und die SYNTH-Werkzeuge in einem Web-Dashboard auf dem Handy installieren, starten, stoppen und überwachen.","url":"https://synthtechlabs.github.io/de/projects/control/","inLanguage":"de","applicationCategory":"DeveloperApplication","operatingSystem":"Android (Termux)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"license":"https://www.apache.org/licenses/LICENSE-2.0","author":{"@id":"https://synthtechlabs.github.io/#org"},"publisher":{"@id":"https://synthtechlabs.github.io/#org"},"codeRepository":"https://github.com/SYNTHTECHLABS/synth-control","downloadUrl":"https://github.com/SYNTHTECHLABS/synth-control"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SYNTH.UNIVERSE","item":"https://synthtechlabs.github.io/de/"},{"@type":"ListItem","position":2,"name":"SYNTH.CONTROL","item":"https://synthtechlabs.github.io/de/projects/control/"}]}]}</script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="nav">
+  <a class="brand" href="/de/" aria-label="SYNTH Tech Labs"><img src="/assets/img/logo-192.png" width="36" height="36" alt=""><span>SYNTH<b>.UNIVERSE</b></span></a>
+  <nav aria-label="Main">
+    <a href="/de/#universe">Universe</a><a href="/de/#projects">Projekte</a><a href="/de/#architect">Der Architekt</a><a href="/de/#start">Loslegen</a>
+    <a class="gh" href="https://github.com/SYNTHTECHLABS" rel="noopener">GitHub</a>
+    <a class="lang" href="/projects/control/" hreflang="en" lang="en">English</a>
+  </nav>
+</header>
+<main id="main">
+<article class="sec proj">
+  <p class="crumb"><a href="/de/#projects">← Alle Werkzeuge</a></p>
+  <p class="kicker">Steuerung &amp; Kern · Beta</p>
+  <h1><span class="ico" aria-hidden="true">🛰️</span> SYNTH.CONTROL</h1>
+  <p class="lead">Das Control Center – installiert, startet und verwaltet alle Werkzeuge.</p>
+  <p class="sub">SYNTH.CONTROL ist ein Web-Dashboard, das auf deinem Handy läuft. Es verwaltet deine lokalen Termux-Dienste, zeigt den Live-Status und startet, stoppt und startet sie neu. Es ist zugleich der Starter für die anderen SYNTH-Werkzeuge: Katalog ansehen, ein Werkzeug mit einem Tipp installieren, wieder entfernen, Port ändern.</p>
+  <div class="cta"><a class="btn primary" href="https://github.com/SYNTHTECHLABS/synth-control" rel="noopener">Quellcode auf GitHub ↗</a></div>
+  <h2>Was es kann</h2>
+  <ul class="ticks"><li>Registrierte Dienste starten, stoppen und neu starten, mit Live-Status (läuft, gestoppt, fremder Prozess auf dem Port)</li><li>Universe-Starter: Katalog, Ein-Tipp-Installation von GitHub, Entfernen und Port-Einstellungen</li><li>Zwei Designs: SYNTH-Architect und Jarvis</li><li>Hört nur auf 127.0.0.1; Aktionen brauchen ein Zugriffstoken und passenden Browser-Ursprung</li><li>Dienste starten als Argumentliste, nie über eine Shell</li><li>Reines Node.js, keine Abhängigkeiten, kein npm install</li></ul>
+  <h2>Installation</h2>
+  
+  <h3>Einzeln</h3>
+  <div class="code"><pre><code>git clone https://github.com/SYNTHTECHLABS/synth-control.git
+cd synth-control
+bash install.sh</code></pre><button class="copy" type="button" data-copy="git clone https://github.com/SYNTHTECHLABS/synth-control.git
+cd synth-control
+bash install.sh" data-done="Kopiert">Kopieren</button></div>
+  <h3>Voraussetzungen</h3><p>Android mit Termux und Node.js 18 oder neuer. Keine npm-Pakete.</p>
+  <dl class="meta"><div><dt>Lizenz</dt><dd>Apache-2.0</dd></div><div><dt>Status</dt><dd>Beta</dd></div><div><dt>Port</dt><dd>4900</dd></div></dl>
+  <h2>Verwandte Werkzeuge</h2>
+  <div class="grid">
+
+  </div>
+</article>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <div><b>SYNTH Tech Labs · Der Architekt</b><p>Alle Projekte sind Open Source unter der Apache-2.0-Lizenz.<br>Keine Cookies, kein Tracking, keine externen Anfragen.</p></div>
+    <ul>
+      <li><a href="https://synthtechlabs.com">synthtechlabs.com</a></li>
+      <li><a href="https://github.com/SYNTHTECHLABS" rel="noopener">GitHub</a></li>
+      <li><a href="https://synthtechlabs.com/kontakt/" rel="noopener">Kontakt</a></li>
+      <li><a href="https://synthtechlabs.com/impressum/" rel="noopener">Impressum</a></li>
+      <li><a href="https://synthtechlabs.com/datenschutz/" rel="noopener">Datenschutz</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="/js/site.js" defer></script>
+</body>
+</html>

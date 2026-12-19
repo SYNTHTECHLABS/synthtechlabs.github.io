@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="de" data-theme="night">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SYNTH.APPBUILDER – aus einer Shopify-Shop-URL eine signierte Android-APK bauen</title>
+<meta name="description" content="Open-Source-Werkzeug, das aus einer Shopify- oder https-Shop-URL eine installierbare, signierte Android-APK oder -AAB mit WebView-Hülle baut, lokal auf deinem Gerät.">
+<meta name="theme-color" content="#03060d">
+<meta name="author" content="Salih Kurtlar">
+<link rel="canonical" href="https://synthtechlabs.github.io/de/projects/appbuilder/">
+<link rel="alternate" hreflang="de" href="https://synthtechlabs.github.io/de/projects/appbuilder/">
+<link rel="alternate" hreflang="en" href="https://synthtechlabs.github.io/projects/appbuilder/">
+<link rel="alternate" hreflang="x-default" href="https://synthtechlabs.github.io/projects/appbuilder/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SYNTH.UNIVERSE">
+<meta property="og:title" content="SYNTH.APPBUILDER – aus einer Shopify-Shop-URL eine signierte Android-APK bauen">
+<meta property="og:description" content="Open-Source-Werkzeug, das aus einer Shopify- oder https-Shop-URL eine installierbare, signierte Android-APK oder -AAB mit WebView-Hülle baut, lokal auf deinem Gerät.">
+<meta property="og:url" content="https://synthtechlabs.github.io/de/projects/appbuilder/">
+<meta property="og:image" content="https://synthtechlabs.github.io/assets/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="64x64" href="/assets/img/favicon-64.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/chakra-petch-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/ibm-plex-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://synthtechlabs.github.io/#org","name":"SYNTH Tech Labs","url":"https://synthtechlabs.com","logo":"https://synthtechlabs.github.io/assets/img/logo-192.png","sameAs":["https://github.com/SYNTHTECHLABS","https://synthtechlabs.com"],"founder":{"@type":"Person","name":"Salih Kurtlar","jobTitle":"Software Architect","url":"https://synthtechlabs.com"}},{"@type":"SoftwareApplication","name":"SYNTH.APPBUILDER","description":"Open-Source-Werkzeug, das aus einer Shopify- oder https-Shop-URL eine installierbare, signierte Android-APK oder -AAB mit WebView-Hülle baut, lokal auf deinem Gerät.","url":"https://synthtechlabs.github.io/de/projects/appbuilder/","inLanguage":"de","applicationCategory":"DeveloperApplication","operatingSystem":"Android (Termux)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"license":"https://www.apache.org/licenses/LICENSE-2.0","author":{"@id":"https://synthtechlabs.github.io/#org"},"publisher":{"@id":"https://synthtechlabs.github.io/#org"},"codeRepository":"https://github.com/SYNTHTECHLABS/synth-appbuilder","downloadUrl":"https://github.com/SYNTHTECHLABS/synth-appbuilder"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SYNTH.UNIVERSE","item":"https://synthtechlabs.github.io/de/"},{"@type":"ListItem","position":2,"name":"SYNTH.APPBUILDER","item":"https://synthtechlabs.github.io/de/projects/appbuilder/"}]}]}</script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="nav">
+  <a class="brand" href="/de/" aria-label="SYNTH Tech Labs"><img src="/assets/img/logo-192.png" width="36" height="36" alt=""><span>SYNTH<b>.UNIVERSE</b></span></a>
+  <nav aria-label="Main">
+    <a href="/de/#universe">Universe</a><a href="/de/#projects">Projekte</a><a href="/de/#architect">Der Architekt</a><a href="/de/#start">Loslegen</a>
+    <a class="gh" href="https://github.com/SYNTHTECHLABS" rel="noopener">GitHub</a>
+    <a class="lang" href="/projects/appbuilder/" hreflang="en" lang="en">English</a>
+  </nav>
+</header>
+<main id="main">
+<article class="sec proj">
+  <p class="crumb"><a href="/de/#projects">← Alle Werkzeuge</a></p>
+  <p class="kicker">Bau &amp; Infrastruktur · Beta</p>
+  <h1><span class="ico" aria-hidden="true">🧱</span> SYNTH.APPBUILDER</h1>
+  <p class="lead">Shop-URL rein, signierte Android-APK raus – lokal.</p>
+  <p class="sub">SYNTH.APPBUILDER packt eine Shop-URL in eine WebView-App-Vorlage und baut, signiert, prüft und exportiert daraus eine installierbare APK oder AAB, mit einem mitgelieferten Gradle-Aufbau auf dem Gerät. Schlüsselspeicher bleiben lokal und liegen nie in einem Repository.</p>
+  <div class="cta"><a class="btn primary" href="https://github.com/SYNTHTECHLABS/synth-appbuilder" rel="noopener">Quellcode auf GitHub ↗</a></div>
+  <h2>Was es kann</h2>
+  <ul class="ticks"><li>WebView-Vorlage für jeden https-Shop</li><li>Mitgelieferter Gradle-Build, Signieren, Prüfen und Export</li><li>Läuft lokal; Schlüsselspeicher verlassen dein Gerät nicht</li><li>Braucht eine Android-Toolchain auf dem Gerät, siehe das Anforderungsdokument im Repository</li></ul>
+  <h2>Installation</h2>
+  <h3>Über das Control Center</h3><p>SYNTH.CONTROL öffnen, im Reiter Universe bei SYNTH.APPBUILDER auf Installieren tippen. Es startet auf Port 4912.</p>
+  <h3>Einzeln</h3>
+  <div class="code"><pre><code>git clone https://github.com/SYNTHTECHLABS/synth-appbuilder.git
+cd synth-appbuilder
+bash install.sh</code></pre><button class="copy" type="button" data-copy="git clone https://github.com/SYNTHTECHLABS/synth-appbuilder.git
+cd synth-appbuilder
+bash install.sh" data-done="Kopiert">Kopieren</button></div>
+  <h3>Voraussetzungen</h3><p>Android mit Termux und Node.js 18 oder neuer. Keine npm-Pakete.</p>
+  <dl class="meta"><div><dt>Lizenz</dt><dd>Apache-2.0</dd></div><div><dt>Status</dt><dd>Beta</dd></div><div><dt>Port</dt><dd>4912</dd></div></dl>
+  <h2>Verwandte Werkzeuge</h2>
+  <div class="grid">
+<article class="card core" data-cat="control">
+  <div class="card-top"><span class="ico" aria-hidden="true">🛰️</span><span class="chip">Steuerung &amp; Kern</span><span class="badge beta">Beta</span></div>
+  <h3><a href="/de/projects/control/">SYNTH.CONTROL</a></h3>
+  <p>Das Control Center – installiert, startet und verwaltet alle Werkzeuge.</p>
+  <div class="card-links"><a href="/de/projects/control/">Details →</a><a href="https://github.com/SYNTHTECHLABS/synth-control" rel="noopener">Repository ↗</a></div>
+</article>
+  </div>
+</article>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <div><b>SYNTH Tech Labs · Der Architekt</b><p>Alle Projekte sind Open Source unter der Apache-2.0-Lizenz.<br>Keine Cookies, kein Tracking, keine externen Anfragen.</p></div>
+    <ul>
+      <li><a href="https://synthtechlabs.com">synthtechlabs.com</a></li>
+      <li><a href="https://github.com/SYNTHTECHLABS" rel="noopener">GitHub</a></li>
+      <li><a href="https://synthtechlabs.com/kontakt/" rel="noopener">Kontakt</a></li>
+      <li><a href="https://synthtechlabs.com/impressum/" rel="noopener">Impressum</a></li>
+      <li><a href="https://synthtechlabs.com/datenschutz/" rel="noopener">Datenschutz</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="/js/site.js" defer></script>
+</body>
+</html>
