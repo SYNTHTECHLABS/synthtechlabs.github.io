@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en" data-theme="night">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Help and support for SYNTH.UNIVERSE and SYNTH.PAYPAL SYNC</title>
+<meta name="description" content="Help with installing and setting up the SYNTH.UNIVERSE tools and the PayPal–Shopify tracking sync: where to ask, what to include, and answers to the most common problems.">
+<meta name="theme-color" content="#03060d">
+<meta name="author" content="Salih Kurtlar">
+<link rel="canonical" href="https://synthtechlabs.github.io/support/">
+<link rel="alternate" hreflang="en" href="https://synthtechlabs.github.io/support/">
+<link rel="alternate" hreflang="de" href="https://synthtechlabs.github.io/de/support/">
+<link rel="alternate" hreflang="x-default" href="https://synthtechlabs.github.io/support/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SYNTH.UNIVERSE">
+<meta property="og:title" content="Help and support for SYNTH.UNIVERSE and SYNTH.PAYPAL SYNC">
+<meta property="og:description" content="Help with installing and setting up the SYNTH.UNIVERSE tools and the PayPal–Shopify tracking sync: where to ask, what to include, and answers to the most common problems.">
+<meta property="og:url" content="https://synthtechlabs.github.io/support/">
+<meta property="og:image" content="https://synthtechlabs.github.io/assets/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="64x64" href="/assets/img/favicon-64.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/chakra-petch-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/ibm-plex-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://synthtechlabs.github.io/#org","name":"SYNTH Tech Labs","url":"https://synthtechlabs.com","logo":"https://synthtechlabs.github.io/assets/img/logo-192.png","sameAs":["https://github.com/SYNTHTECHLABS","https://synthtechlabs.com"],"founder":{"@type":"Person","name":"Salih Kurtlar","jobTitle":"Software Architect","url":"https://synthtechlabs.com"}},{"@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"The Termux installation or pkg fails.","acceptedAnswer":{"@type":"Answer","text":"Use Termux from F-Droid or from GitHub releases, not from the Play Store. The Play Store version is outdated and its package sources no longer work. Then run pkg update && pkg upgrade -y."}},{"@type":"Question","name":"node: command not found.","acceptedAnswer":{"@type":"Answer","text":"Install Node.js with pkg install -y nodejs git. The tools need Node.js 18 or newer and no other packages."}},{"@type":"Question","name":"The dashboard or setup wizard does not open.","acceptedAnswer":{"@type":"Answer","text":"Open the address shown when you start the tool, for example http://127.0.0.1:4918/ for PayPal Sync. It only works on the same phone, never from another device. If the port is taken, another instance is probably still running: stop it first, or set another port in the setup wizard."}},{"@type":"Question","name":"The dashboard asks for an access token.","acceptedAnswer":{"@type":"Answer","text":"The token was shown once at the end of the setup and is stored in config.json (~/.config/synth/paypal-sync/ for PayPal Sync). Show only that line with grep '\"token\"' ~/.config/synth/paypal-sync/config.json and paste it into the dashboard. Do not post the line anywhere."}},{"@type":"Question","name":"I filled in the setup wrongly and want to start again.","acceptedAnswer":{"@type":"Answer","text":"Stop the tool, delete config.json (its location is in the error message or in the README) and start the tool again. The setup wizard returns. Your keys are only on your device, so nothing else is affected."}},{"@type":"Question","name":"“Live mode is selected, but the credentials were not entered”.","acceptedAnswer":{"@type":"Answer","text":"The setup was finished in Live mode with empty PayPal or Shopify fields. Repeat the setup and fill them in, or choose Demo mode to try the tool without any account. Since version 0.3.0 the wizard no longer lets you finish with empty fields."}},{"@type":"Question","name":"How do I update the tool?","acceptedAnswer":{"@type":"Answer","text":"In the folder you cloned the tool into, run git pull and then bash update.sh. It makes a backup, replaces only the program and rolls back on an error. Your settings stay in place."}},{"@type":"Question","name":"Auto-sync says “paused”.","acceptedAnswer":{"@type":"Answer","text":"The automation stops itself after the first failed or unconfirmed write and tells you why on the dashboard. Check at PayPal, then press Resume. This is intentional so that a problem never repeats unnoticed."}},{"@type":"Question","name":"Orders are skipped in the preview.","acceptedAnswer":{"@type":"Answer","text":"Every skipped order is listed with its reason: no tracking number yet, not paid with PayPal, tracking already at PayPal, the Shopify receipt has no PayPal reference, or PayPal does not confirm the payment. Nothing is guessed, so such orders have to be handled by hand."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SYNTH.UNIVERSE","item":"https://synthtechlabs.github.io/"},{"@type":"ListItem","position":2,"name":"Help & support","item":"https://synthtechlabs.github.io/support/"}]}]}</script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="brand" href="/" aria-label="SYNTH Tech Labs"><img src="/assets/img/logo-192.png" width="36" height="36" alt=""><span>SYNTH<b>.UNIVERSE</b></span></a>
+  <nav aria-label="Main">
+    <a href="/#universe">Universe</a><a href="/#projects">Projects</a><a href="/#architect">The Architect</a><a href="/#start">Get started</a>
+    <a href="/support/">Support</a>
+    <a class="gh" href="https://github.com/SYNTHTECHLABS" rel="noopener">GitHub</a>
+    <a class="lang" href="/de/support/" hreflang="de" lang="de">Deutsch</a>
+  </nav>
+</header>
+<main id="main">
+<article class="sec proj">
+  <p class="crumb"><a href="/">← SYNTH.UNIVERSE</a></p>
+  <p class="kicker">Help &amp; support</p>
+  <h1>Help with installation and setup</h1>
+  <p class="lead">These tools are built and maintained by one person. You get free help here, in public, so that the answers help the next person too. There is no guaranteed response time, but every question is read.</p>
+  <h2>Where to get help</h2>
+  <div class="grid">
+<article class="card"><h3>Ask a question</h3><p>Stuck during installation or setup? Not sure how to get your PayPal or Shopify keys? Ask in the discussions. Other users can see the answer and benefit from it.</p><div class="card-links"><a href="https://github.com/SYNTHTECHLABS/synth-paypal-sync/discussions" rel="noopener">Open the discussions ↗</a></div></article>
+<article class="card"><h3>Report a problem</h3><p>Something does not work, an error message appears, or the result looks wrong? Open an issue and pick the template “Help with installation or setup” or “Bug report”. It asks for exactly what is needed.</p><div class="card-links"><a href="https://github.com/SYNTHTECHLABS/synth-paypal-sync/issues/new/choose" rel="noopener">Open an issue ↗</a></div></article>
+<article class="card"><h3>Private or business matters</h3><p>For anything that should not be public, use the contact page of synthtechlabs.com. Security problems: please use a private security advisory in the repository instead of a public issue.</p><div class="card-links"><a href="https://synthtechlabs.com/kontakt/" rel="noopener">Contact ↗</a></div></article>
+  </div>
+  <h2>What to include in your question</h2>
+  <ul class="ticks"><li>The tool and its version (shown in the dashboard header, for example “SYNTH.PAYPAL SYNC v0.4.0”).</li><li>What you did, what you expected and what happened instead. The exact error message helps most.</li><li>Your device and Android version, and where Termux comes from (F-Droid or GitHub).</li><li>The output of <code>node -v</code> and, if it is about installing, of the command that failed.</li></ul>
+  <h2>Never post these</h2>
+  <p class="note">Client secrets, access tokens (shpat_…), the file config.json, screenshots that show keys, or real order and customer data. If you pasted one by accident, delete the post and create a new secret in the PayPal or Shopify dashboard. Demo data and the setup wizard screens are safe to share.</p>
+  <h2>Common problems</h2>
+  <h3>The Termux installation or <code>pkg</code> fails.</h3><p>Use Termux from F-Droid or from GitHub releases, not from the Play Store. The Play Store version is outdated and its package sources no longer work. Then run <code>pkg update &amp;&amp; pkg upgrade -y</code>.</p>
+  <h3><code>node: command not found</code>.</h3><p>Install Node.js with <code>pkg install -y nodejs git</code>. The tools need Node.js 18 or newer and no other packages.</p>
+  <h3>The dashboard or setup wizard does not open.</h3><p>Open the address shown when you start the tool, for example http://127.0.0.1:4918/ for PayPal Sync. It only works on the same phone, never from another device. If the port is taken, another instance is probably still running: stop it first, or set another port in the setup wizard.</p>
+  <h3>The dashboard asks for an access token.</h3><p>The token was shown once at the end of the setup and is stored in config.json (~/.config/synth/paypal-sync/ for PayPal Sync). Show only that line with <code>grep &#39;&quot;token&quot;&#39; ~/.config/synth/paypal-sync/config.json</code> and paste it into the dashboard. Do not post the line anywhere.</p>
+  <h3>I filled in the setup wrongly and want to start again.</h3><p>Stop the tool, delete config.json (its location is in the error message or in the README) and start the tool again. The setup wizard returns. Your keys are only on your device, so nothing else is affected.</p>
+  <h3>“Live mode is selected, but the credentials were not entered”.</h3><p>The setup was finished in Live mode with empty PayPal or Shopify fields. Repeat the setup and fill them in, or choose Demo mode to try the tool without any account. Since version 0.3.0 the wizard no longer lets you finish with empty fields.</p>
+  <h3>How do I update the tool?</h3><p>In the folder you cloned the tool into, run <code>git pull</code> and then <code>bash update.sh</code>. It makes a backup, replaces only the program and rolls back on an error. Your settings stay in place.</p>
+  <h3>Auto-sync says “paused”.</h3><p>The automation stops itself after the first failed or unconfirmed write and tells you why on the dashboard. Check at PayPal, then press Resume. This is intentional so that a problem never repeats unnoticed.</p>
+  <h3>Orders are skipped in the preview.</h3><p>Every skipped order is listed with its reason: no tracking number yet, not paid with PayPal, tracking already at PayPal, the Shopify receipt has no PayPal reference, or PayPal does not confirm the payment. Nothing is guessed, so such orders have to be handled by hand.</p>
+  <h2>PayPal Sync: the connection test fails</h2>
+  <p class="sub">In the setup wizard press “Test connection” for PayPal and for Shopify. Green means it works. If not:</p>
+  <dl class="faqdl"><dt>PayPal: login failed</dt><dd>Client ID and Secret copied completely? Sandbox keys only work with the environment Sandbox, live keys only with Live.</dd><dt>Shopify: token exchange failed (invalid_client)</dt><dd>Client ID and Client secret must come from the same installed Dev Dashboard app. The client secret is not an access token.</dd><dt>Shopify: shop_not_permitted</dt><dd>App and shop must belong to the same Shopify organization. Create the app in the organization that owns the shop.</dd><dt>Shopify: connected, but read_orders is missing</dt><dd>Release a new app version that includes the scope read_orders and approve it in the shop.</dd><dt>Shopify: HTTP 401 or 403 with an old token</dt><dd>The token starts with shpat_, the app is installed and has the scope read_orders. After changing scopes, reinstall and copy the new token.</dd></dl>
+  <p><a class="btn primary" href="/projects/paypal-sync/#api-keys">Step-by-step guide to the API keys →</a></p>
+  <h2>Issues per tool</h2>
+  <p class="sub">Each tool has its own issue tracker:</p>
+  <ul class="ticks"><li><a href="https://github.com/SYNTHTECHLABS/synth-control/issues" rel="noopener">SYNTH.CONTROL ↗</a></li><li><a href="https://github.com/SYNTHTECHLABS/synth-paypal-sync/issues" rel="noopener">SYNTH.PAYPAL SYNC ↗</a></li><li><a href="https://github.com/SYNTHTECHLABS/synth-backup/issues" rel="noopener">SYNTH.BACKUP ↗</a></li><li><a href="https://github.com/SYNTHTECHLABS/synth-health/issues" rel="noopener">SYNTH.HEALTH ↗</a></li><li><a href="https://github.com/SYNTHTECHLABS/synth-appbuilder/issues" rel="noopener">SYNTH.APPBUILDER ↗</a></li><li><a href="https://github.com/SYNTHTECHLABS/synth-tasker-bridge/issues" rel="noopener">SYNTH.TASKER BRIDGE ↗</a></li><li><a href="https://github.com/SYNTHTECHLABS/synth-tasker-gen/issues" rel="noopener">SYNTH.TASKER GEN ↗</a></li><li><a href="https://github.com/SYNTHTECHLABS/synth-gemini-gateway/issues" rel="noopener">SYNTH.GEMINI GATEWAY ↗</a></li><li><a href="https://github.com/SYNTHTECHLABS/synth-claude-bridge/issues" rel="noopener">SYNTH.CLAUDE BRIDGE ↗</a></li><li><a href="https://github.com/SYNTHTECHLABS/synth-m5-flasher/issues" rel="noopener">SYNTH.M5 FLASHER ↗</a></li><li><a href="https://github.com/SYNTHTECHLABS/synth-m5-hub/issues" rel="noopener">SYNTH.M5 HUB ↗</a></li></ul>
+</article>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <div><b>SYNTH Tech Labs · The Architect</b><p>All projects are open source under the Apache-2.0 license.<br>No cookies, no tracking, no external requests.</p></div>
+    <ul>
+      <li><a href="https://synthtechlabs.com">synthtechlabs.com</a></li>
+      <li><a href="https://github.com/SYNTHTECHLABS" rel="noopener">GitHub</a></li>
+      <li><a href="/support/">Help &amp; support</a></li>
+      <li><a href="/credits/">Credits</a></li>
+      <li><a href="https://synthtechlabs.com/kontakt/" rel="noopener">Contact</a></li>
+      <li><a href="https://synthtechlabs.com/impressum/" rel="noopener">Legal notice</a></li>
+      <li><a href="https://synthtechlabs.com/datenschutz/" rel="noopener">Privacy</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="/js/site.js" defer></script>
+</body>
+</html>

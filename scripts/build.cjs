@@ -59,6 +59,7 @@ function header(lang, p, home) {
   <a class="brand" href="${pre}/" aria-label="SYNTH Tech Labs"><img src="/assets/img/logo-192.png" width="36" height="36" alt=""><span>SYNTH<b>.UNIVERSE</b></span></a>
   <nav aria-label="Main">
     ${a('#universe', u.nav.universe)}${a('#projects', u.nav.projects)}${a('#architect', u.nav.architect)}${a('#start', u.nav.start)}
+    <a href="${pre}/support/">${esc(u.nav.support)}</a>
     <a class="gh" href="${D.org}" rel="noopener">GitHub</a>
     <a class="lang" href="${pagePath(u.otherLang, p) || '/'}" hreflang="${u.otherLang}" lang="${u.otherLang}">${esc(u.otherLabel)}</a>
   </nav>
@@ -74,6 +75,8 @@ function footer(lang) {
     <ul>
       <li><a href="${D.main}">synthtechlabs.com</a></li>
       <li><a href="${D.org}" rel="noopener">GitHub</a></li>
+      <li><a href="${lang === 'en' ? '' : '/de'}/support/">${esc(u.supportLink)}</a></li>
+      <li><a href="${lang === 'en' ? '' : '/de'}/credits/">${esc(u.creditsLink)}</a></li>
       <li><a href="${D.legal.contact}" rel="noopener">${esc(u.contact)}</a></li>
       <li><a href="${D.legal.imprint}" rel="noopener">${esc(u.imprint)}</a></li>
       <li><a href="${D.legal.privacy}" rel="noopener">${esc(u.privacy)}</a></li>
@@ -220,6 +223,69 @@ ${related.map(x => card(lang, x)).join('\n')}
 ` + footer(lang);
 }
 
+
+function supportPage(lang) {
+  const u = L(lang), S = D.support, t = S[lang], pre = lang === 'en' ? '' : '/de', pp = '/support/';
+  const md = s => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
+  const ld = { '@context': 'https://schema.org', '@graph': [orgLd,
+    { '@type': 'FAQPage', inLanguage: lang, mainEntity: t.faq.map(f => ({ '@type': 'Question', name: f.q.replace(/`/g, ''), acceptedAnswer: { '@type': 'Answer', text: f.a.replace(/`/g, '') } })) },
+    { '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'SYNTH.UNIVERSE', item: url(lang, '/') },
+      { '@type': 'ListItem', position: 2, name: t.kicker, item: url(lang, pp) }] }] };
+  return head(lang, pp, t.title, t.desc, ld) + `<body class="page">
+${header(lang, pp, false)}<main id="main">
+<article class="sec proj">
+  <p class="crumb"><a href="${pre}/">← SYNTH.UNIVERSE</a></p>
+  <p class="kicker">${esc(t.kicker)}</p>
+  <h1>${esc(t.h1)}</h1>
+  <p class="lead">${esc(t.lead)}</p>
+  <h2>${esc(t.channelsH)}</h2>
+  <div class="grid">
+${S.channels.map(c => `<article class="card"><h3>${esc(c[lang].h)}</h3><p>${esc(c[lang].t)}</p><div class="card-links"><a href="${c.url === 'CONTACT' ? D.legal.contact : c.url}" rel="noopener">${esc(c[lang].a)} ↗</a></div></article>`).join('\n')}
+  </div>
+  <h2>${esc(t.beforeH)}</h2>
+  <ul class="ticks">${t.before.map(x => `<li>${md(x)}</li>`).join('')}</ul>
+  <h2>${esc(t.neverH)}</h2>
+  <p class="note">${esc(t.never)}</p>
+  <h2>${esc(t.faqH)}</h2>
+  ${t.faq.map(f => `<h3>${md(f.q)}</h3><p>${md(f.a)}</p>`).join('\n  ')}
+  <h2>${esc(t.ppH)}</h2>
+  <p class="sub">${esc(t.ppIntro)}</p>
+  <dl class="faqdl">${t.pp.map(r => `<dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd>`).join('')}</dl>
+  <p><a class="btn primary" href="${pre}/projects/paypal-sync/#api-keys">${esc(t.guideLink)} →</a></p>
+  <h2>${esc(t.issuesH)}</h2>
+  <p class="sub">${esc(t.issuesIntro)}</p>
+  <ul class="ticks">${published.map(x => `<li><a href="${D.org}/${x.repo}/issues" rel="noopener">${esc(x.name)} ↗</a></li>`).join('')}</ul>
+</article>
+</main>
+` + footer(lang);
+}
+
+function creditsPage(lang) {
+  const u = L(lang), C = D.credits, t = C[lang], pre = lang === 'en' ? '' : '/de', pp = '/credits/';
+  const ld = { '@context': 'https://schema.org', '@graph': [orgLd,
+    { '@type': 'WebPage', name: t.title, url: url(lang, pp), inLanguage: lang, description: t.desc, publisher: { '@id': BASE + '/#org' } },
+    { '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'SYNTH.UNIVERSE', item: url(lang, '/') },
+      { '@type': 'ListItem', position: 2, name: t.kicker, item: url(lang, pp) }] }] };
+  const used = it => it.use.includes('all') ? esc(t.everywhere) : it.use.map(s => { const p = D.projects.find(x => x.slug === s); return `<a href="${pre}/projects/${s}/">${esc(p.name)}</a>`; }).join(', ');
+  return head(lang, pp, t.title, t.desc, ld) + `<body class="page">
+${header(lang, pp, false)}<main id="main">
+<article class="sec proj">
+  <p class="crumb"><a href="${pre}/">← SYNTH.UNIVERSE</a></p>
+  <p class="kicker">${esc(t.kicker)}</p>
+  <h1>${esc(t.h1)}</h1>
+  <p class="lead">${esc(t.lead)}</p>
+  <div class="grid">
+${C.items.map(i => `<article class="card"><h3><a href="${i.url}" rel="noopener">${esc(i.name)} ↗</a></h3><p class="sub">${esc(i.by)}</p><p>${esc(i[lang])}</p><p class="sub">${esc(t.usedIn)}: ${used(i)}</p></article>`).join('\n')}
+  </div>
+  <h2>${esc(t.legalH)}</h2>
+  <p class="note">${esc(t.legal)}</p>
+</article>
+</main>
+` + footer(lang);
+}
+
 function notFound() {
   const u = L('en');
   return head('en', '/404.html', u.page.notFoundTitle + ' · SYNTH.UNIVERSE', u.page.notFoundText, { '@context': 'https://schema.org', '@type': 'WebPage', name: 'Not found' }).replace('<meta name="description"', '<meta name="robots" content="noindex">\n<meta name="description"') + `<body class="page">
@@ -236,7 +302,11 @@ function write(rel, content) {
 const urls = [];
 for (const lang of ['en', 'de']) {
   write(lang === 'en' ? 'index.html' : 'de/index.html', home(lang));
-  urls.push('/');
+  if (lang === 'en') urls.push('/');
+  write((lang === 'en' ? '' : 'de/') + 'support/index.html', supportPage(lang));
+  if (lang === 'en') urls.push('/support/');
+  write((lang === 'en' ? '' : 'de/') + 'credits/index.html', creditsPage(lang));
+  if (lang === 'en') urls.push('/credits/');
   for (const p of D.projects) {
     write((lang === 'en' ? '' : 'de/') + `projects/${p.slug}/index.html`, projectPage(lang, p));
     if (lang === 'en') urls.push(`/projects/${p.slug}/`);

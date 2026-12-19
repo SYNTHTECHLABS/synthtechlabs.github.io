@@ -130,3 +130,5 @@ main{display:block}
 .proj .note{display:block;margin:20px 0}
 
 .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px;margin:12px 0 8px}.shots figure{margin:0}.shots img{width:100%;height:auto;border:1px solid var(--line-2);border-radius:12px;display:block}.shots figcaption{color:var(--muted);font-size:.88rem;margin-top:6px}
+.faqdl{margin:8px 0 16px}.faqdl dt{font-weight:700;margin-top:14px}.faqdl dd{margin:4px 0 0;color:var(--muted)}
+.proj code{background:rgba(255,255,255,.06);padding:1px 6px;border-radius:6px;font-size:.92em}

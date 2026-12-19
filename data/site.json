@@ -44,7 +44,8 @@
     "universe": "Universe",
     "projects": "Projects",
     "architect": "The Architect",
-    "start": "Get started"
+    "start": "Get started",
+    "support": "Support"
    },
    "skip": "Skip to content",
    "heroKicker": "SYNTH.UNIVERSE · open source",
@@ -151,7 +152,9 @@
     "notFoundTitle": "Page not found",
     "notFoundText": "This page does not exist. Go back to the start page.",
     "screenshots": "Screenshots"
-   }
+   },
+   "supportLink": "Help & support",
+   "creditsLink": "Credits"
   },
   "de": {
    "lang": "de",
@@ -162,7 +165,8 @@
     "universe": "Universe",
     "projects": "Projekte",
     "architect": "Der Architekt",
-    "start": "Loslegen"
+    "start": "Loslegen",
+    "support": "Hilfe"
    },
    "skip": "Zum Inhalt springen",
    "heroKicker": "SYNTH.UNIVERSE · Open Source",
@@ -269,7 +273,9 @@
     "notFoundTitle": "Seite nicht gefunden",
     "notFoundText": "Diese Seite gibt es nicht. Zurück zur Startseite.",
     "screenshots": "Screenshots"
-   }
+   },
+   "supportLink": "Hilfe & Support",
+   "creditsLink": "Danksagung"
   }
  },
  "projects": [
@@ -810,5 +816,395 @@
     ]
    }
   }
- ]
+ ],
+ "support": {
+  "channels": [
+   {
+    "id": "ask",
+    "url": "https://github.com/SYNTHTECHLABS/synth-paypal-sync/discussions",
+    "en": {
+     "h": "Ask a question",
+     "t": "Stuck during installation or setup? Not sure how to get your PayPal or Shopify keys? Ask in the discussions. Other users can see the answer and benefit from it.",
+     "a": "Open the discussions"
+    },
+    "de": {
+     "h": "Frage stellen",
+     "t": "Hängst du bei Installation oder Einrichtung fest? Weißt du nicht, wie du an deine PayPal- oder Shopify-Schlüssel kommst? Frag in den Diskussionen. Die Antwort sehen auch andere und haben etwas davon.",
+     "a": "Diskussionen öffnen"
+    }
+   },
+   {
+    "id": "bug",
+    "url": "https://github.com/SYNTHTECHLABS/synth-paypal-sync/issues/new/choose",
+    "en": {
+     "h": "Report a problem",
+     "t": "Something does not work, an error message appears, or the result looks wrong? Open an issue and pick the template “Help with installation or setup” or “Bug report”. It asks for exactly what is needed.",
+     "a": "Open an issue"
+    },
+    "de": {
+     "h": "Problem melden",
+     "t": "Etwas funktioniert nicht, es erscheint eine Fehlermeldung oder das Ergebnis sieht falsch aus? Eröffne ein Issue und wähle die Vorlage „Hilfe bei Installation oder Einrichtung“ oder „Fehlerbericht“. Sie fragt genau das ab, was gebraucht wird.",
+     "a": "Issue eröffnen"
+    }
+   },
+   {
+    "id": "private",
+    "url": "CONTACT",
+    "en": {
+     "h": "Private or business matters",
+     "t": "For anything that should not be public, use the contact page of synthtechlabs.com. Security problems: please use a private security advisory in the repository instead of a public issue.",
+     "a": "Contact"
+    },
+    "de": {
+     "h": "Privates und Geschäftliches",
+     "t": "Für alles, was nicht öffentlich sein soll, nutze die Kontaktseite von synthtechlabs.com. Sicherheitsprobleme bitte als privaten Security-Hinweis im Repository melden, nicht als öffentliches Issue.",
+     "a": "Kontakt"
+    }
+   }
+  ],
+  "en": {
+   "title": "Help and support for SYNTH.UNIVERSE and SYNTH.PAYPAL SYNC",
+   "desc": "Help with installing and setting up the SYNTH.UNIVERSE tools and the PayPal–Shopify tracking sync: where to ask, what to include, and answers to the most common problems.",
+   "kicker": "Help & support",
+   "h1": "Help with installation and setup",
+   "lead": "These tools are built and maintained by one person. You get free help here, in public, so that the answers help the next person too. There is no guaranteed response time, but every question is read.",
+   "channelsH": "Where to get help",
+   "beforeH": "What to include in your question",
+   "before": [
+    "The tool and its version (shown in the dashboard header, for example “SYNTH.PAYPAL SYNC v0.4.0”).",
+    "What you did, what you expected and what happened instead. The exact error message helps most.",
+    "Your device and Android version, and where Termux comes from (F-Droid or GitHub).",
+    "The output of `node -v` and, if it is about installing, of the command that failed."
+   ],
+   "neverH": "Never post these",
+   "never": "Client secrets, access tokens (shpat_…), the file config.json, screenshots that show keys, or real order and customer data. If you pasted one by accident, delete the post and create a new secret in the PayPal or Shopify dashboard. Demo data and the setup wizard screens are safe to share.",
+   "faqH": "Common problems",
+   "faq": [
+    {
+     "q": "The Termux installation or `pkg` fails.",
+     "a": "Use Termux from F-Droid or from GitHub releases, not from the Play Store. The Play Store version is outdated and its package sources no longer work. Then run `pkg update && pkg upgrade -y`."
+    },
+    {
+     "q": "`node: command not found`.",
+     "a": "Install Node.js with `pkg install -y nodejs git`. The tools need Node.js 18 or newer and no other packages."
+    },
+    {
+     "q": "The dashboard or setup wizard does not open.",
+     "a": "Open the address shown when you start the tool, for example http://127.0.0.1:4918/ for PayPal Sync. It only works on the same phone, never from another device. If the port is taken, another instance is probably still running: stop it first, or set another port in the setup wizard."
+    },
+    {
+     "q": "The dashboard asks for an access token.",
+     "a": "The token was shown once at the end of the setup and is stored in config.json (~/.config/synth/paypal-sync/ for PayPal Sync). Show only that line with `grep '\"token\"' ~/.config/synth/paypal-sync/config.json` and paste it into the dashboard. Do not post the line anywhere."
+    },
+    {
+     "q": "I filled in the setup wrongly and want to start again.",
+     "a": "Stop the tool, delete config.json (its location is in the error message or in the README) and start the tool again. The setup wizard returns. Your keys are only on your device, so nothing else is affected."
+    },
+    {
+     "q": "“Live mode is selected, but the credentials were not entered”.",
+     "a": "The setup was finished in Live mode with empty PayPal or Shopify fields. Repeat the setup and fill them in, or choose Demo mode to try the tool without any account. Since version 0.3.0 the wizard no longer lets you finish with empty fields."
+    },
+    {
+     "q": "How do I update the tool?",
+     "a": "In the folder you cloned the tool into, run `git pull` and then `bash update.sh`. It makes a backup, replaces only the program and rolls back on an error. Your settings stay in place."
+    },
+    {
+     "q": "Auto-sync says “paused”.",
+     "a": "The automation stops itself after the first failed or unconfirmed write and tells you why on the dashboard. Check at PayPal, then press Resume. This is intentional so that a problem never repeats unnoticed."
+    },
+    {
+     "q": "Orders are skipped in the preview.",
+     "a": "Every skipped order is listed with its reason: no tracking number yet, not paid with PayPal, tracking already at PayPal, the Shopify receipt has no PayPal reference, or PayPal does not confirm the payment. Nothing is guessed, so such orders have to be handled by hand."
+    }
+   ],
+   "ppH": "PayPal Sync: the connection test fails",
+   "ppIntro": "In the setup wizard press “Test connection” for PayPal and for Shopify. Green means it works. If not:",
+   "pp": [
+    [
+     "PayPal: login failed",
+     "Client ID and Secret copied completely? Sandbox keys only work with the environment Sandbox, live keys only with Live."
+    ],
+    [
+     "Shopify: token exchange failed (invalid_client)",
+     "Client ID and Client secret must come from the same installed Dev Dashboard app. The client secret is not an access token."
+    ],
+    [
+     "Shopify: shop_not_permitted",
+     "App and shop must belong to the same Shopify organization. Create the app in the organization that owns the shop."
+    ],
+    [
+     "Shopify: connected, but read_orders is missing",
+     "Release a new app version that includes the scope read_orders and approve it in the shop."
+    ],
+    [
+     "Shopify: HTTP 401 or 403 with an old token",
+     "The token starts with shpat_, the app is installed and has the scope read_orders. After changing scopes, reinstall and copy the new token."
+    ]
+   ],
+   "guideLink": "Step-by-step guide to the API keys",
+   "guideNote": "Everything about getting the keys is in the PayPal Sync guide.",
+   "issuesH": "Issues per tool",
+   "issuesIntro": "Each tool has its own issue tracker:"
+  },
+  "de": {
+   "title": "Hilfe und Support für SYNTH.UNIVERSE und SYNTH.PAYPAL SYNC",
+   "desc": "Hilfe bei Installation und Einrichtung der SYNTH.UNIVERSE-Werkzeuge und der PayPal–Shopify-Sendungsnummern-Synchronisierung: wo du fragst, was du angeben solltest und Antworten auf die häufigsten Probleme.",
+   "kicker": "Hilfe & Support",
+   "h1": "Hilfe bei Installation und Einrichtung",
+   "lead": "Diese Werkzeuge werden von einer einzelnen Person gebaut und gepflegt. Hilfe gibt es hier kostenlos und öffentlich, damit die Antworten auch der nächsten Person nützen. Es gibt keine garantierte Antwortzeit, aber jede Frage wird gelesen.",
+   "channelsH": "Wo du Hilfe bekommst",
+   "beforeH": "Was in deine Frage gehört",
+   "before": [
+    "Das Werkzeug und seine Version (steht im Kopf des Dashboards, zum Beispiel „SYNTH.PAYPAL SYNC v0.4.0“).",
+    "Was du getan hast, was du erwartet hast und was stattdessen passiert ist. Die genaue Fehlermeldung hilft am meisten.",
+    "Dein Gerät und die Android-Version sowie die Herkunft von Termux (F-Droid oder GitHub).",
+    "Die Ausgabe von `node -v` und, wenn es um die Installation geht, des Befehls, der fehlgeschlagen ist."
+   ],
+   "neverH": "Das niemals posten",
+   "never": "Client-Secrets, Zugriffstokens (shpat_…), die Datei config.json, Screenshots mit sichtbaren Schlüsseln oder echte Bestell- und Kundendaten. Ist dir doch eines herausgerutscht, lösche den Beitrag und erzeuge im PayPal- oder Shopify-Dashboard ein neues Secret. Demodaten und Bilder des Einrichtungsassistenten kannst du gefahrlos zeigen.",
+   "faqH": "Häufige Probleme",
+   "faq": [
+    {
+     "q": "Die Termux-Installation oder `pkg` schlägt fehl.",
+     "a": "Nimm Termux aus F-Droid oder von den GitHub-Releases, nicht aus dem Play Store. Die Play-Store-Version ist veraltet, ihre Paketquellen funktionieren nicht mehr. Danach `pkg update && pkg upgrade -y` ausführen."
+    },
+    {
+     "q": "`node: command not found`.",
+     "a": "Installiere Node.js mit `pkg install -y nodejs git`. Die Werkzeuge brauchen Node.js 18 oder neuer und sonst keine Pakete."
+    },
+    {
+     "q": "Dashboard oder Einrichtungsassistent öffnet sich nicht.",
+     "a": "Öffne die Adresse, die beim Start angezeigt wird, bei PayPal Sync zum Beispiel http://127.0.0.1:4918/. Sie funktioniert nur auf demselben Telefon, nie von einem anderen Gerät. Ist der Port belegt, läuft vermutlich noch eine andere Instanz: erst diese beenden oder im Assistenten einen anderen Port wählen."
+    },
+    {
+     "q": "Das Dashboard fragt nach einem Zugriffstoken.",
+     "a": "Das Token wurde am Ende der Einrichtung einmal angezeigt und steht in der config.json (bei PayPal Sync unter ~/.config/synth/paypal-sync/). Zeige nur diese Zeile mit `grep '\"token\"' ~/.config/synth/paypal-sync/config.json` und füge sie im Dashboard ein. Poste sie nirgends."
+    },
+    {
+     "q": "Ich habe die Einrichtung falsch ausgefüllt und will neu beginnen.",
+     "a": "Beende das Werkzeug, lösche die config.json (der Pfad steht in der Fehlermeldung oder in der README) und starte neu. Der Einrichtungsassistent kommt wieder. Deine Schlüssel liegen nur auf deinem Gerät, sonst ist nichts betroffen."
+    },
+    {
+     "q": "„Live mode is selected, but the credentials were not entered“.",
+     "a": "Die Einrichtung wurde im Live-Modus mit leeren PayPal- oder Shopify-Feldern beendet. Wiederhole die Einrichtung und fülle sie aus, oder wähle den Demo-Modus, um das Werkzeug ohne Konto auszuprobieren. Seit Version 0.3.0 lässt der Assistent leere Felder nicht mehr zu."
+    },
+    {
+     "q": "Wie aktualisiere ich das Werkzeug?",
+     "a": "Gehe in den Ordner, in den du das Werkzeug geklont hast, und führe `git pull` und danach `bash update.sh` aus. Es legt ein Backup an, ersetzt nur das Programm und macht bei einem Fehler alles rückgängig. Deine Einstellungen bleiben erhalten."
+    },
+    {
+     "q": "Der Auto-Sync zeigt „paused“ (pausiert).",
+     "a": "Die Automatik hält sich nach dem ersten fehlgeschlagenen oder unbestätigten Schreibvorgang selbst an und nennt dir im Dashboard den Grund. Prüfe es bei PayPal und drücke dann „Resume“. Das ist Absicht, damit sich ein Problem nie unbemerkt wiederholt."
+    },
+    {
+     "q": "In der Vorschau werden Bestellungen übersprungen.",
+     "a": "Jede übersprungene Bestellung steht mit Grund in der Liste: noch keine Sendungsnummer, nicht per PayPal bezahlt, Tracking schon bei PayPal, der Shopify-Beleg enthält keine PayPal-Referenz oder PayPal bestätigt die Zahlung nicht. Es wird nichts geraten, solche Bestellungen müssen von Hand bearbeitet werden."
+    }
+   ],
+   "ppH": "PayPal Sync: der Verbindungstest schlägt fehl",
+   "ppIntro": "Drücke im Einrichtungsassistenten „Test connection“ für PayPal und für Shopify. Grün heißt: es funktioniert. Wenn nicht:",
+   "pp": [
+    [
+     "PayPal: login failed",
+     "Client-ID und Secret vollständig kopiert? Sandbox-Schlüssel funktionieren nur mit der Umgebung Sandbox, Live-Schlüssel nur mit Live."
+    ],
+    [
+     "Shopify: token exchange failed (invalid_client)",
+     "Client-ID und Client-Secret müssen aus derselben installierten Dev-Dashboard-App stammen. Das Client-Secret ist kein Zugriffstoken."
+    ],
+    [
+     "Shopify: shop_not_permitted",
+     "App und Shop müssen zur selben Shopify-Organisation gehören. Erstelle die App in der Organisation, der der Shop gehört."
+    ],
+    [
+     "Shopify: verbunden, aber read_orders fehlt",
+     "Veröffentliche eine neue App-Version mit dem Scope read_orders und bestätige sie im Shop."
+    ],
+    [
+     "Shopify: HTTP 401 oder 403 mit altem Token",
+     "Das Token beginnt mit shpat_, die App ist installiert und hat den Scope read_orders. Nach Scope-Änderungen neu installieren und das neue Token kopieren."
+    ]
+   ],
+   "guideLink": "Schritt-für-Schritt-Anleitung zu den API-Schlüsseln",
+   "guideNote": "Alles zur Beschaffung der Schlüssel steht in der Anleitung zu PayPal Sync.",
+   "issuesH": "Issues je Werkzeug",
+   "issuesIntro": "Jedes Werkzeug hat sein eigenes Issue-Board:"
+  }
+ },
+ "credits": {
+  "items": [
+   {
+    "id": "tasker",
+    "name": "Tasker",
+    "by": "João Dias (joaomgcd)",
+    "url": "https://tasker.joaoapps.com/",
+    "use": [
+     "tasker-bridge",
+     "tasker-gen",
+     "claude-bridge",
+     "health"
+    ],
+    "en": "The Android automation app. Our Tasker tools hand it broadcasts and generate profiles and tasks it imports. Tasker is a paid app that you buy and install yourself.",
+    "de": "Die Android-Automatisierungs-App. Unsere Tasker-Werkzeuge schicken ihr Broadcasts und erzeugen Profile und Tasks, die sie importiert. Tasker ist eine kostenpflichtige App, die du selbst kaufst und installierst."
+   },
+   {
+    "id": "termux",
+    "name": "Termux",
+    "by": "Termux contributors",
+    "url": "https://termux.dev/",
+    "use": [
+     "all"
+    ],
+    "en": "The terminal environment on Android that all of our tools run in.",
+    "de": "Die Terminal-Umgebung unter Android, in der alle unsere Werkzeuge laufen."
+   },
+   {
+    "id": "node",
+    "name": "Node.js",
+    "by": "OpenJS Foundation",
+    "url": "https://nodejs.org/",
+    "use": [
+     "all"
+    ],
+    "en": "The runtime. Our tools use only its standard library and have no other dependencies.",
+    "de": "Die Laufzeitumgebung. Unsere Werkzeuge nutzen nur ihre Standardbibliothek und haben sonst keine Abhängigkeiten."
+   },
+   {
+    "id": "gemini",
+    "name": "Gemini CLI",
+    "by": "Google",
+    "url": "https://github.com/google-gemini/gemini-cli",
+    "use": [
+     "gemini-gateway",
+     "tasker-gen"
+    ],
+    "en": "Google’s command-line client for Gemini. We only call your own, locally installed copy.",
+    "de": "Googles Kommandozeilen-Client für Gemini. Wir rufen nur deine eigene, lokal installierte Kopie auf."
+   },
+   {
+    "id": "claude",
+    "name": "Claude Code",
+    "by": "Anthropic",
+    "url": "https://www.anthropic.com/claude-code",
+    "use": [
+     "claude-bridge"
+    ],
+    "en": "The coding assistant that CLAUDE BRIDGE connects to Tasker. You install and sign in to it yourself.",
+    "de": "Der Coding-Assistent, den CLAUDE BRIDGE mit Tasker verbindet. Du installierst und meldest ihn selbst an."
+   },
+   {
+    "id": "esptool",
+    "name": "esptool and esptool-js",
+    "by": "Espressif Systems",
+    "url": "https://github.com/espressif/esptool-js",
+    "use": [
+     "m5-flasher"
+    ],
+    "en": "The tools that read and write the flash memory of ESP32 chips. esptool-js is bundled in the browser flasher; esptool is used from your system in the terminal path.",
+    "de": "Die Werkzeuge, die den Flash-Speicher von ESP32-Chips lesen und schreiben. esptool-js ist im Browser-Flasher gebündelt, esptool wird im Terminal-Weg vom System genutzt."
+   },
+   {
+    "id": "wsp",
+    "name": "web-serial-polyfill",
+    "by": "Google LLC",
+    "url": "https://github.com/google/web-serial-polyfill",
+    "use": [
+     "m5-flasher"
+    ],
+    "en": "Lets the browser flasher talk to the chip over USB on Android.",
+    "de": "Lässt den Browser-Flasher unter Android per USB mit dem Chip sprechen."
+   },
+   {
+    "id": "espidf",
+    "name": "Arduino-ESP32, ESP-IDF and esp32-camera",
+    "by": "Espressif Systems",
+    "url": "https://github.com/espressif/arduino-esp32",
+    "use": [
+     "m5-hub"
+    ],
+    "en": "The foundation of the node firmware for the M5Stack sticks and cameras.",
+    "de": "Die Grundlage der Knoten-Firmware für die M5Stack-Sticks und -Kameras."
+   },
+   {
+    "id": "m5gfx",
+    "name": "M5GFX",
+    "by": "M5Stack",
+    "url": "https://github.com/m5stack/M5GFX",
+    "use": [
+     "m5-hub"
+    ],
+    "en": "The display library of the M5Stack display node.",
+    "de": "Die Anzeigebibliothek des M5Stack-Display-Knotens."
+   },
+   {
+    "id": "rclone",
+    "name": "rclone",
+    "by": "The rclone authors",
+    "url": "https://rclone.org/",
+    "use": [
+     "backup"
+    ],
+    "en": "Optional: copies your backups to your own cloud account.",
+    "de": "Optional: kopiert deine Backups in dein eigenes Cloud-Konto."
+   },
+   {
+    "id": "gradle",
+    "name": "Gradle and the Android SDK",
+    "by": "Gradle Inc. and Google",
+    "url": "https://gradle.org/",
+    "use": [
+     "appbuilder"
+    ],
+    "en": "Build tools that turn a store address into a signed Android APK on your phone.",
+    "de": "Build-Werkzeuge, die aus einer Shop-Adresse auf deinem Telefon eine signierte Android-APK machen."
+   },
+   {
+    "id": "paypal",
+    "name": "PayPal REST API",
+    "by": "PayPal",
+    "url": "https://developer.paypal.com/",
+    "use": [
+     "paypal-sync"
+    ],
+    "en": "The interface that PayPal SYNC uses to check a payment and add tracking.",
+    "de": "Die Schnittstelle, über die PayPal SYNC eine Zahlung prüft und das Tracking einträgt."
+   },
+   {
+    "id": "shopify",
+    "name": "Shopify Admin API",
+    "by": "Shopify",
+    "url": "https://shopify.dev/",
+    "use": [
+     "paypal-sync",
+     "appbuilder"
+    ],
+    "en": "The interface that PayPal SYNC reads orders from (read-only).",
+    "de": "Die Schnittstelle, aus der PayPal SYNC Bestellungen liest (nur lesend)."
+   }
+  ],
+  "en": {
+   "title": "Credits – the projects SYNTH.UNIVERSE is built on",
+   "desc": "SYNTH.UNIVERSE stands on the work of others: Tasker, Termux, Node.js, Gemini CLI, Claude Code, Espressif, M5Stack and more. Who we use, what for and where to find them.",
+   "kicker": "Credits",
+   "h1": "Built on the work of others",
+   "lead": "Our tools only exist because of these projects. We link to each of them so you can find them, support them and see where they are used. Thank you to everyone who builds them.",
+   "usedIn": "Used in",
+   "everywhere": "all tools",
+   "visit": "Visit",
+   "legalH": "Names and trademarks",
+   "legal": "All names and logos belong to their owners. SYNTH.UNIVERSE is an independent project and is not affiliated with, sponsored or endorsed by any of them. These links are plain links, we earn nothing from them."
+  },
+  "de": {
+   "title": "Danksagung – die Projekte, auf denen SYNTH.UNIVERSE aufbaut",
+   "desc": "SYNTH.UNIVERSE steht auf der Arbeit anderer: Tasker, Termux, Node.js, Gemini CLI, Claude Code, Espressif, M5Stack und mehr. Was wir nutzen, wofür und wo du es findest.",
+   "kicker": "Danksagung",
+   "h1": "Gebaut auf der Arbeit anderer",
+   "lead": "Unsere Werkzeuge gibt es nur wegen dieser Projekte. Wir verlinken jedes davon, damit du es findest, unterstützen kannst und siehst, wo es zum Einsatz kommt. Danke an alle, die sie bauen.",
+   "usedIn": "Eingesetzt in",
+   "everywhere": "allen Werkzeugen",
+   "visit": "Besuchen",
+   "legalH": "Namen und Marken",
+   "legal": "Alle Namen und Logos gehören ihren Inhabern. SYNTH.UNIVERSE ist ein unabhängiges Projekt und steht in keiner Verbindung zu ihnen, wird nicht von ihnen gesponsert oder empfohlen. Die Links sind einfache Links, wir verdienen nichts daran."
+  }
+ }
 }
