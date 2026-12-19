@@ -125,3 +125,6 @@ main{display:block}
 /* scroll reveal (only with JS) */
 .js .sec h2,.js .card,.js .principles li,.js .steps li{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
 .js .in{opacity:1!important;transform:none!important}
+
+.stepslist{margin:.4em 0 1.2em;padding-left:1.4em;color:var(--muted)}.stepslist li{margin:.5em 0}.stepslist li::marker{color:var(--neon);font-weight:700}
+.proj .note{display:block;margin:20px 0}

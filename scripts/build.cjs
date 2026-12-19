@@ -183,6 +183,7 @@ function projectPage(lang, p) {
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
       license: 'https://www.apache.org/licenses/LICENSE-2.0', author: { '@id': BASE + '/#org' }, publisher: { '@id': BASE + '/#org' }
     }, p.published ? { codeRepository: `${D.org}/${p.repo}`, downloadUrl: `${D.org}/${p.repo}` } : {}),
+    ...(t.guide ? [{ '@type': 'HowTo', name: t.guide.title, description: t.guide.intro, inLanguage: lang, step: t.guide.blocks.flatMap(b => b.steps.map(x => ({ '@type': 'HowToStep', name: b.h, text: x }))) }] : []),
     { '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'SYNTH.UNIVERSE', item: url(lang, '/') },
       { '@type': 'ListItem', position: 2, name: p.name, item: url(lang, pp) }] }] };
@@ -204,6 +205,10 @@ ${header(lang, pp, false)}<main id="main">
   <div class="code"><pre><code>${esc(clone)}</code></pre><button class="copy" type="button" data-copy="${esc(clone)}" data-done="${esc(u.copied)}">${esc(u.copy)}</button></div>
   <h3>${esc(u.page.requirements)}</h3><p>${esc(u.page.reqDefault)}</p>` : ''}
   <dl class="meta"><div><dt>${esc(u.page.license)}</dt><dd>${esc(u.page.licenseValue)}</dd></div><div><dt>${esc(u.page.status)}</dt><dd>${esc(p.status === 'soon' ? u.soon : u.beta)}</dd></div><div><dt>${esc(u.page.port)}</dt><dd>${p.port}</dd></div></dl>
+  ${t.guide ? `<section id="${t.guide.id}"><h2>${esc(t.guide.title)}</h2><p class="sub">${esc(t.guide.intro)}</p>
+  ${t.guide.blocks.map(b => `<h3>${esc(b.h)}</h3><ol class="stepslist">${b.steps.map(x => `<li>${esc(x)}</li>`).join('')}</ol>`).join('\n  ')}
+  <p class="note">${esc(t.guide.note)}</p>
+  ${p.published ? `<p><a href="${D.org}/${p.repo}/blob/main/docs/API-KEYS.md" rel="noopener">${esc(t.guide.more)} ↗</a></p>` : ''}</section>` : ''}
   <h2>${esc(u.page.related)}</h2>
   <div class="grid">
 ${related.map(x => card(lang, x)).join('\n')}
