@@ -59,7 +59,7 @@ function header(lang, p, home) {
   const a = (h, t) => `<a href="${home ? '' : pre + '/'}${h}">${esc(t)}</a>`;
   return `<a class="skip" href="#main">${esc(u.skip)}</a>
 <header class="nav">
-  <a class="brand" href="${pre}/" aria-label="SYNTH Tech Labs"><img src="/assets/img/logo-192.png" width="36" height="36" alt=""><span>SYNTH<b>.UNIVERSE</b></span></a>
+  <a class="brand" href="${pre}/" aria-label="SYNTH Tech Labs"><img src="/assets/img/logo-192.png" width="36" height="36" alt=""><span translate="no" class="notranslate">SYNTH<b>.UNIVERSE</b></span></a>
   <nav aria-label="Main">
     ${a('#universe', u.nav.universe)}${a('#projects', u.nav.projects)}${a('#architect', u.nav.architect)}${a('#start', u.nav.start)}
     <a href="${pre}/support/">${esc(u.nav.support)}</a>
@@ -103,7 +103,7 @@ function card(lang, p) {
   const badge = p.status === 'soon' ? u.soon : (p.status === 'beta' ? u.beta : '');
   return `<article class="card${p.core ? ' core' : ''}${p.published ? '' : ' soon'}" data-cat="${p.category}">
   <div class="card-top"><span class="ico" aria-hidden="true">${p.icon}</span><span class="chip">${esc(D.categories[p.category][lang])}</span>${badge ? `<span class="badge ${p.status}">${esc(badge)}</span>` : ''}</div>
-  <h3><a href="${pre}/projects/${p.slug}/">${esc(p.name)}</a></h3>
+  <h3><a href="${pre}/projects/${p.slug}/" translate="no" class="notranslate">${esc(p.name)}</a></h3>
   <p>${esc(t.tagline)}</p>
   <div class="card-links"><a href="${pre}/projects/${p.slug}/">${esc(u.readMore)} →</a>${p.published ? `<a href="${D.org}/${p.repo}" rel="noopener">${esc(u.repo)} ↗</a>` : ''}</div>
 </article>`;
@@ -113,7 +113,7 @@ function diagram(lang) {
   const pre = lang === 'en' ? '' : '/de';
   const core = D.projects.find(p => p.core), rest = D.projects.filter(p => !p.core);
   const R = 230, C = 300, n = rest.length;
-  let svg = `<svg class="map" viewBox="0 0 600 600" role="img" aria-label="${esc(core.name)} — ${esc(rest.map(short).join(', '))}">`;
+  let svg = `<svg class="map notranslate" translate="no" viewBox="0 0 600 600" role="img" aria-label="${esc(core.name)} — ${esc(rest.map(short).join(', '))}">`;
   rest.forEach((p, i) => {
     const a = -Math.PI / 2 + (2 * Math.PI * i) / n, x = C + R * Math.cos(a), y = C + R * Math.sin(a);
     svg += `<line x1="${C}" y1="${C}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" class="ln"/>`;
@@ -199,7 +199,7 @@ ${header(lang, pp, false)}<main id="main">
 <article class="sec proj">
   <p class="crumb"><a href="${pre}/#projects">← ${esc(u.page.back)}</a></p>
   <p class="kicker">${esc(D.categories[p.category][lang])}${p.status === 'soon' ? ' · ' + esc(u.soon) : p.status === 'beta' ? ' · ' + esc(u.beta) : ''}</p>
-  <h1><span class="ico" aria-hidden="true">${p.icon}</span> ${esc(p.name)}</h1>
+  <h1><span class="ico" aria-hidden="true">${p.icon}</span> <span translate="no" class="notranslate">${esc(p.name)}</span></h1>
   <p class="lead">${esc(t.tagline)}</p>
   <p class="sub">${esc(t.summary)}</p>
   <div class="cta">${p.published ? `<a class="btn primary" href="${D.org}/${p.repo}" rel="noopener">${esc(u.page.sourceCode)} ↗</a>` : `<span class="note">${esc(u.page.notPublished)}</span>`}</div>
@@ -258,7 +258,7 @@ ${S.channels.map(c => `<article class="card"><h3>${esc(c[lang].h)}</h3><p>${esc(
   <p><a class="btn primary" href="${pre}/projects/paypal-sync/#api-keys">${esc(t.guideLink)} →</a></p>
   <h2>${esc(t.issuesH)}</h2>
   <p class="sub">${esc(t.issuesIntro)}</p>
-  <ul class="ticks">${published.map(x => `<li><a href="${D.org}/${x.repo}/issues" rel="noopener">${esc(x.name)} ↗</a></li>`).join('')}</ul>
+  <ul class="ticks">${published.map(x => `<li><a href="${D.org}/${x.repo}/issues" rel="noopener" translate="no" class="notranslate">${esc(x.name)} ↗</a></li>`).join('')}</ul>
 </article>
 </main>
 ` + footer(lang);
@@ -280,7 +280,7 @@ ${header(lang, pp, false)}<main id="main">
   <h1>${esc(t.h1)}</h1>
   <p class="lead">${esc(t.lead)}</p>
   <div class="grid">
-${C.items.map(i => `<article class="card"><h3><a href="${i.url}" rel="noopener">${esc(i.name)} ↗</a></h3><p class="sub">${esc(i.by)}</p><p>${esc(i[lang])}</p><p class="sub">${esc(t.usedIn)}: ${used(i)}</p></article>`).join('\n')}
+${C.items.map(i => `<article class="card"><h3><a href="${i.url}" rel="noopener" translate="no" class="notranslate">${esc(i.name)} ↗</a></h3><p class="sub">${esc(i.by)}</p><p>${esc(i[lang])}</p><p class="sub">${esc(t.usedIn)}: ${used(i)}</p></article>`).join('\n')}
   </div>
   <h2>${esc(t.legalH)}</h2>
   <p class="note">${esc(t.legal)}</p>
