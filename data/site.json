@@ -84,7 +84,7 @@
    "repo": "Repository",
    "architectKicker": "The Architect",
    "architectTitle": "I build the connection in between.",
-   "architectText": "A device sends a signal. An application is waiting for it. In between sits my work: hardware, software, interfaces and automation, thought of as one system. I am Salih Kurtlar, a self-employed software architect with hardware know-how. The technology behind it is called SYNTH.",
+   "architectText": "A device sends a signal. An application is waiting for it. In between sits my work: hardware, software, interfaces and automation, thought of as one system. I am Salih Kurtlar, a software engineer and software architect. I design and build systems at SYNTH.",
    "principles": [
     [
      "Understand first, then build.",
@@ -205,7 +205,7 @@
    "repo": "Repository",
    "architectKicker": "Der Architekt",
    "architectTitle": "Ich baue die Verbindung dazwischen.",
-   "architectText": "Ein Gerät sendet ein Signal. Eine Anwendung wartet darauf. Dazwischen liegt meine Arbeit: Hardware, Software, Schnittstellen und Automatisierung, als ein System gedacht. Ich bin Salih Kurtlar, selbstständiger Softwarearchitekt mit Hardwarewissen. Die Technologie dahinter heißt SYNTH.",
+   "architectText": "Ein Gerät sendet ein Signal. Eine Anwendung wartet darauf. Dazwischen liegt meine Arbeit: Hardware, Software, Schnittstellen und Automatisierung, als ein System gedacht. Ich bin Salih Kurtlar, Software Engineer und Software Architect. Bei SYNTH entwerfe und entwickle ich Systeme.",
    "principles": [
     [
      "Erst verstehen, dann bauen.",
