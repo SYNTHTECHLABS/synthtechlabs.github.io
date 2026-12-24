@@ -41,7 +41,7 @@
 <main id="main">
 <article class="sec proj">
   <p class="crumb"><a href="/de/#projects">← Alle Werkzeuge</a></p>
-  <p class="kicker">Handel &amp; Geschäft · Beta</p>
+  <p class="kicker">Handel &amp; Geschäft · Alpha</p>
   <h1><span class="ico" aria-hidden="true">💳</span> <span translate="no" class="notranslate">SYNTH.PAYPAL SYNC</span></h1>
   <p class="lead">Shopify-Sendungsnummern geprüft und automatisch zu PayPal.</p>
   <p class="sub">SYNTH.PAYPAL SYNC liest Sendungsnummern und Versanddienstleister versandter Shopify-Bestellungen, findet die PayPal-Zahlung jeder Bestellung, lässt sie von PayPal bestätigen und trägt das Tracking über PayPals Add Tracking ein. Eine Sendungsverfolgung an der Zahlung verbessert den Verkäuferschutz und hilft bei Streitfällen. Es wird nichts geraten: Bestellungen ohne bestätigte PayPal-Zahlung werden übersprungen und mit Grund aufgelistet. Es läuft auf deinem eigenen Gerät mit deinen eigenen Zugangsdaten.</p>
@@ -59,7 +59,7 @@ bash install.sh</code></pre><button class="copy" type="button" data-copy="git cl
 cd synth-paypal-sync
 bash install.sh" data-done="Kopiert">Kopieren</button></div>
   <h3>Voraussetzungen</h3><p>Android mit Termux und Node.js 18 oder neuer. Keine npm-Pakete.</p>
-  <dl class="meta"><div><dt>Lizenz</dt><dd>Apache-2.0</dd></div><div><dt>Status</dt><dd>Beta</dd></div><div><dt>Port</dt><dd>4918</dd></div></dl>
+  <dl class="meta"><div><dt>Lizenz</dt><dd>Apache-2.0</dd></div><div><dt>Status</dt><dd>Alpha</dd></div><div><dt>Port</dt><dd>4918</dd></div></dl>
   <section id="api-keys"><h2>PayPal- und Shopify-API-Schlüssel selbst erstellen</h2><p class="sub">Der Live-Modus braucht zwei Zugangsdaten, die du einmalig selbst anlegst. Der Demo-Modus braucht keine. Beide bleiben auf deinem Gerät. Probiere zuerst PayPals Sandbox aus und wechsle dann auf Live.</p>
   <h3>PayPal: REST-App (Client-ID und Secret)</h3><ol class="stepslist"><li>Melde dich auf developer.paypal.com/dashboard mit deinem normalen PayPal-Konto an.</li><li>Wähle oben Sandbox zum Testen oder Live für echte Daten.</li><li>Öffne Apps &amp; Credentials und klicke auf Create App. Vergib einen Namen wie „SYNTH Tracking Sync“ und wähle den App-Typ Merchant.</li><li>Kopiere die Client-ID und das Secret. Das sind die beiden PayPal-Werte für den Einrichtungsassistenten. Transaction Search wird nicht gebraucht.</li></ol>
   <h3>Shopify: neue App aus dem Dev Dashboard (Client-ID und Secret)</h3><ol class="stepslist"><li>Öffne dev.shopify.com/dashboard und melde dich mit dem Konto der Shopify-Organisation an, der dein Shop gehört.</li><li>Klicke auf Apps, Create app und vergib einen Namen wie „SYNTH Tracking Sync“.</li><li>Füge unter Access den Bereich read_orders hinzu (read_all_orders nur, wenn du Bestellungen älter als 60 Tage brauchst) und veröffentliche die App-Version.</li><li>Installiere die App in deinem Shop und bestätige die Berechtigungen.</li><li>Öffne die Einstellungen der App und kopiere die Client-ID und das Client-Secret.</li><li>Wähle im Assistenten die Option für die neue App und trage Shop-Domain (deinshop.myshopify.com), Client-ID und Client-Secret ein. Das Werkzeug tauscht sie selbst gegen ein kurzlebiges Token.</li><li>Wichtig: Diese Anmeldung funktioniert nur, wenn App und Shop zur selben Shopify-Organisation gehören. Die Fehlermeldung shop_not_permitted bedeutet, dass sie es nicht tun.</li></ol>
@@ -70,7 +70,7 @@ bash install.sh" data-done="Kopiert">Kopieren</button></div>
   <h2>Verwandte Werkzeuge</h2>
   <div class="grid">
 <article class="card core" data-cat="control">
-  <div class="card-top"><span class="ico" aria-hidden="true">🛰️</span><span class="chip">Steuerung &amp; Kern</span><span class="badge beta">Beta</span></div>
+  <div class="card-top"><span class="ico" aria-hidden="true">🛰️</span><span class="chip">Steuerung &amp; Kern</span><span class="badge alpha">Alpha</span></div>
   <h3><a href="/de/projects/control/" translate="no" class="notranslate">SYNTH.CONTROL</a></h3>
   <p>Das Control Center – installiert, startet und verwaltet alle Werkzeuge.</p>
   <div class="card-links"><a href="/de/projects/control/">Details →</a><a href="https://github.com/SYNTHTECHLABS/synth-control" rel="noopener">Repository ↗</a></div>

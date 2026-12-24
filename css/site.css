@@ -82,7 +82,7 @@ main{display:block}
 .ico{font-size:1.5rem;line-height:1}
 .chip{font:600 .7rem var(--f-mono);letter-spacing:.06em;color:var(--cyan);border:1px solid var(--line-2);border-radius:999px;padding:2px 9px}
 .badge{font:700 .68rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:2px 9px;margin-left:auto}
-.badge.beta{color:var(--neon);border:1px solid rgba(90,247,142,.45)}.badge.soon{color:var(--cyan);border:1px dashed var(--line-2)}
+.badge.alpha{color:var(--neon);border:1px solid rgba(90,247,142,.45)}.badge.soon{color:var(--cyan);border:1px dashed var(--line-2)}
 .card h3 a{color:var(--ink)}.card h3 a:hover{color:var(--neon)}
 .card p{color:var(--muted);font-size:.95rem;flex:1}
 .card-links{display:flex;gap:16px;flex-wrap:wrap;font-size:.9rem;margin-top:4px}

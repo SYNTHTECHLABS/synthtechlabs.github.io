@@ -41,7 +41,7 @@
 <main id="main">
 <article class="sec proj">
   <p class="crumb"><a href="/#projects">← All tools</a></p>
-  <p class="kicker">Business &amp; Commerce · Beta</p>
+  <p class="kicker">Business &amp; Commerce · Alpha</p>
   <h1><span class="ico" aria-hidden="true">💳</span> <span translate="no" class="notranslate">SYNTH.PAYPAL SYNC</span></h1>
   <p class="lead">Shopify tracking numbers into PayPal, checked and automatic.</p>
   <p class="sub">SYNTH.PAYPAL SYNC reads the tracking numbers and carriers of shipped Shopify orders, finds the PayPal payment of each order, has PayPal confirm it and then adds the tracking through PayPal&#39;s Add Tracking. Tracking on the payment improves seller protection and helps with disputes. Nothing is guessed: orders without a confirmed PayPal payment are skipped and listed with the reason. It runs on your own device with your own credentials.</p>
@@ -59,7 +59,7 @@ bash install.sh</code></pre><button class="copy" type="button" data-copy="git cl
 cd synth-paypal-sync
 bash install.sh" data-done="Copied">Copy</button></div>
   <h3>Requirements</h3><p>Android with Termux and Node.js 18 or newer. No npm packages.</p>
-  <dl class="meta"><div><dt>License</dt><dd>Apache-2.0</dd></div><div><dt>Status</dt><dd>Beta</dd></div><div><dt>Port</dt><dd>4918</dd></div></dl>
+  <dl class="meta"><div><dt>License</dt><dd>Apache-2.0</dd></div><div><dt>Status</dt><dd>Alpha</dd></div><div><dt>Port</dt><dd>4918</dd></div></dl>
   <section id="api-keys"><h2>Create your PayPal and Shopify API keys</h2><p class="sub">Live mode needs two credentials that you create yourself, once. Demo mode needs none. Both stay on your device. Try PayPal&#39;s Sandbox first, then switch to Live.</p>
   <h3>PayPal: REST app (client ID and secret)</h3><ol class="stepslist"><li>Log in at developer.paypal.com/dashboard with your normal PayPal account.</li><li>Choose Sandbox for testing or Live for real data at the top of the page.</li><li>Open Apps &amp; Credentials and click Create App. Give it a name such as &quot;SYNTH Tracking Sync&quot; and pick the app type Merchant.</li><li>Copy the Client ID and the Secret. These are the two PayPal values for the setup wizard. Transaction Search is not needed.</li></ol>
   <h3>Shopify: new app from the Dev Dashboard (Client ID and secret)</h3><ol class="stepslist"><li>Open dev.shopify.com/dashboard and sign in with the account of the Shopify organization that owns your shop.</li><li>Click Apps, Create app and give it a name such as &quot;SYNTH Tracking Sync&quot;.</li><li>Under Access add the scope read_orders (read_all_orders only if you need orders older than 60 days) and release the app version.</li><li>Install the app on your shop and approve the permissions.</li><li>Open the app&#39;s Settings and copy the Client ID and the Client secret.</li><li>In the wizard choose the new-app option and enter the shop domain (yourshop.myshopify.com), Client ID and Client secret. The tool exchanges them for a short-lived token by itself.</li><li>Important: this login only works when the app and the shop belong to the same Shopify organization. The error shop_not_permitted means they do not.</li></ol>
@@ -70,7 +70,7 @@ bash install.sh" data-done="Copied">Copy</button></div>
   <h2>Related tools</h2>
   <div class="grid">
 <article class="card core" data-cat="control">
-  <div class="card-top"><span class="ico" aria-hidden="true">🛰️</span><span class="chip">Control &amp; Core</span><span class="badge beta">Beta</span></div>
+  <div class="card-top"><span class="ico" aria-hidden="true">🛰️</span><span class="chip">Control &amp; Core</span><span class="badge alpha">Alpha</span></div>
   <h3><a href="/projects/control/" translate="no" class="notranslate">SYNTH.CONTROL</a></h3>
   <p>The control center — installs, starts and manages all tools.</p>
   <div class="card-links"><a href="/projects/control/">Details →</a><a href="https://github.com/SYNTHTECHLABS/synth-control" rel="noopener">Repository ↗</a></div>
