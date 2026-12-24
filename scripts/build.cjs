@@ -100,7 +100,7 @@ const orgLd = {
 
 function card(lang, p) {
   const u = L(lang), t = p[lang], pre = lang === 'en' ? '' : '/de';
-  const badge = p.status === 'soon' ? u.soon : (p.status === 'alpha' ? u.alpha : '');
+  const badge = p.status === 'soon' ? u.soon : '';
   return `<article class="card${p.core ? ' core' : ''}${p.published ? '' : ' soon'}" data-cat="${p.category}">
   <div class="card-top"><span class="ico" aria-hidden="true">${p.icon}</span><span class="chip">${esc(D.categories[p.category][lang])}</span>${badge ? `<span class="badge ${p.status}">${esc(badge)}</span>` : ''}</div>
   <h3><a href="${pre}/projects/${p.slug}/" translate="no" class="notranslate">${esc(p.name)}</a></h3>
@@ -198,7 +198,7 @@ function projectPage(lang, p) {
 ${header(lang, pp, false)}<main id="main">
 <article class="sec proj">
   <p class="crumb"><a href="${pre}/#projects">← ${esc(u.page.back)}</a></p>
-  <p class="kicker">${esc(D.categories[p.category][lang])}${p.status === 'soon' ? ' · ' + esc(u.soon) : p.status === 'alpha' ? ' · ' + esc(u.alpha) : ''}</p>
+  <p class="kicker">${esc(D.categories[p.category][lang])}${p.status === 'soon' ? ' · ' + esc(u.soon) : ''}</p>
   <h1><span class="ico" aria-hidden="true">${p.icon}</span> <span translate="no" class="notranslate">${esc(p.name)}</span></h1>
   <p class="lead">${esc(t.tagline)}</p>
   <p class="sub">${esc(t.summary)}</p>
@@ -212,7 +212,7 @@ ${header(lang, pp, false)}<main id="main">
   <h3>${esc(u.page.standalone)}</h3>
   <div class="code"><pre><code>${esc(clone)}</code></pre><button class="copy" type="button" data-copy="${esc(clone)}" data-done="${esc(u.copied)}">${esc(u.copy)}</button></div>
   <h3>${esc(u.page.requirements)}</h3><p>${esc(u.page.reqDefault)}</p>` : ''}
-  <dl class="meta"><div><dt>${esc(u.page.license)}</dt><dd>${esc(u.page.licenseValue)}</dd></div><div><dt>${esc(u.page.status)}</dt><dd>${esc(p.status === 'soon' ? u.soon : u.alpha)}</dd></div><div><dt>${esc(u.page.port)}</dt><dd>${p.port}</dd></div></dl>
+  <dl class="meta"><div><dt>${esc(u.page.license)}</dt><dd>${esc(u.page.licenseValue)}</dd></div>${p.status === 'soon' ? `<div><dt>${esc(u.page.status)}</dt><dd>${esc(u.soon)}</dd></div>` : ''}<div><dt>${esc(u.page.port)}</dt><dd>${p.port}</dd></div></dl>
   ${t.guide ? `<section id="${t.guide.id}"><h2>${esc(t.guide.title)}</h2><p class="sub">${esc(t.guide.intro)}</p>
   ${t.guide.blocks.map(b => `<h3>${esc(b.h)}</h3><ol class="stepslist">${b.steps.map(x => `<li>${esc(x)}</li>`).join('')}</ol>`).join('\n  ')}
   <p class="note">${esc(t.guide.note)}</p>

@@ -79,7 +79,6 @@
    "projectsText": "Every tool is a small Node.js service without dependencies. Open source under Apache-2.0.",
    "all": "All",
    "soon": "Coming soon",
-   "alpha": "Alpha",
    "readMore": "Details",
    "repo": "Repository",
    "architectKicker": "The Architect",
@@ -200,7 +199,6 @@
    "projectsText": "Jedes Werkzeug ist ein kleiner Node.js-Dienst ohne Abhängigkeiten. Open Source unter Apache-2.0.",
    "all": "Alle",
    "soon": "Bald verfügbar",
-   "alpha": "Alpha",
    "readMore": "Details",
    "repo": "Repository",
    "architectKicker": "Der Architekt",
@@ -286,7 +284,6 @@
    "core": true,
    "port": 4900,
    "category": "control",
-   "status": "alpha",
    "icon": "🛰️",
    "name": "SYNTH.CONTROL",
    "en": {
@@ -324,7 +321,6 @@
    "published": true,
    "port": 4918,
    "category": "business",
-   "status": "alpha",
    "icon": "💳",
    "name": "SYNTH.PAYPAL SYNC",
    "en": {
@@ -514,7 +510,6 @@
    "published": true,
    "port": 4910,
    "category": "ops",
-   "status": "alpha",
    "icon": "💾",
    "name": "SYNTH.BACKUP",
    "en": {
@@ -550,7 +545,6 @@
    "published": true,
    "port": 4914,
    "category": "ops",
-   "status": "alpha",
    "icon": "❤️‍🩹",
    "name": "SYNTH.HEALTH",
    "en": {
@@ -586,7 +580,6 @@
    "published": true,
    "port": 4912,
    "category": "infrastructure",
-   "status": "alpha",
    "icon": "🧱",
    "name": "SYNTH.APPBUILDER",
    "en": {
@@ -620,7 +613,6 @@
    "published": true,
    "port": 4913,
    "category": "ops",
-   "status": "alpha",
    "icon": "🔗",
    "name": "SYNTH.TASKER BRIDGE",
    "en": {
@@ -654,7 +646,6 @@
    "published": true,
    "port": 4921,
    "category": "ai",
-   "status": "alpha",
    "icon": "🧩",
    "name": "SYNTH.TASKER GEN",
    "en": {
@@ -688,7 +679,6 @@
    "published": true,
    "port": 4911,
    "category": "ai",
-   "status": "alpha",
    "icon": "✨",
    "name": "SYNTH.GEMINI GATEWAY",
    "en": {
@@ -722,7 +712,6 @@
    "published": true,
    "port": 4922,
    "category": "ops",
-   "status": "alpha",
    "icon": "🤖",
    "name": "SYNTH.CLAUDE BRIDGE",
    "en": {
@@ -756,7 +745,6 @@
    "published": true,
    "port": 37860,
    "category": "hardware",
-   "status": "alpha",
    "icon": "⚡",
    "name": "SYNTH.M5 FLASHER",
    "en": {
@@ -788,7 +776,6 @@
    "published": true,
    "port": 37855,
    "category": "hardware",
-   "status": "alpha",
    "icon": "📡",
    "name": "SYNTH.M5 HUB",
    "en": {
